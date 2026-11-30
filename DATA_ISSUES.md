@@ -88,3 +88,29 @@ The avatar’s opening shoe-to-ball spacing is a display estimate scaled to the 
 Clean-cohort rollout evaluation has TrackMan landing and resting coordinates but no measured arrival azimuth or intermediate turf path. Opposite-heading counts test internal geometry; sign agreement uses recorded displacement.
 
 Six visually reviewed early launches show clear wrong-object associations on Andrew 04 and Eduardo 11. Lucas 04 has a large carry miss despite close point agreement. Single-reviewer cropped-point annotations are provisional. [Review](reports/clean_launch_audit.md)
+
+November 25 video review confirmed transient backward hips despite high detector visibility. Occluded ankle depth and shaft endpoints remain uncertain. The range still has near-180° club direction errors on some readable frames. The shaft benchmark has few rapid impact frames and no calibrated 3D clubhead-speed reference. [Review details](reports/pose_and_shaft_decision.md)
+
+The November 28 net-demo upload has no independent calibration or known impact marker. A clean archived shot can produce a very different estimate after autonomous re-tracking. Optional sensor CSVs are retained without claiming synchronized IMU measurements. Phase timestamps outside reviewed departure intervals are estimates.
+
+Film-room checkpoint times are estimates. The archive uses 12 reviewed departure intervals, 60 automatic first ball-track observations and four approximate clip timings. Their nearest 30 fps review frames can differ from contact. The foot pivot is an animation assumption. Session-relative pose offsets describe a camera view and do not measure weight distribution or diagnose swing faults.
+
+Film-room impact correction: the default two-second mark for Rohan session 1 shots 03–05 showed the backswing. Coach-specific visually selected delivery frames are 75, 74, and 74 at 30 fps. The changes are confined to the coach; no new native impact labels or model inputs. Takeaway timing was visually corrected for Lucas 07, Andrew 02 and Eduardo 16. The new marks and head rings remain approximate monocular image observations. A missing or foreshortened shaft can prevent a checkpoint reading, and guide crossings alone do not diagnose shot shape.
+
+Body callouts describe projected MediaPipe landmarks from the down-the-line camera. Visibility gates suppress obscured joints. Angle and displacement thresholds describe camera-view differences and have not been validated as diagnoses of swing faults.
+
+Head direction at the delivery checkpoint was visually reviewed in source-frame crops. The face profile or cap brim suggests the ball area in all 76 archive frames; eye fixation cannot be verified. Shaft visibility at the revised late checkpoint supports 57 plane comparisons; the other 19 abstain. These coach-only annotations do not label native contact times or alter model data.
+
+Eye-on-ball cones illustrate the reviewed downward head orientation toward the hitting area. Their angular width is illustrative. Arm overlap and loose clothing prevent confident right-elbow localization in 21 of the 76 top frames, which omit the elbow overlay.
+
+Local coach notes are authored rules applied to reviewed video evidence. Repeated observations can legitimately share advice. Differences in head/hip projection can reflect camera perspective; the selected focus is a review priority, not a diagnosis.
+
+Studio prediction eligibility requires accepted geometry and aligned club coverage. IMU time is relative to the candidate gyro peak. Saturated accelerometer traces are diagnostic. The 120 Hz club animation interpolates reconstructed orientations.
+
+The +100 to +400 ms gyro interval uses aligned peak time. Its lateral association is observational and the target-specific blend was selected retrospectively.
+
+Endpoint gains from retrospective curvature decomposition concentrate in Sid. Peak-relative timing and single-session golfer coverage limit generalization.
+
+Sparse review points cover 31 swings and were consulted during tracker development. Nine of 78 still lack a time match. Rohan 1 04 has a recovered trajectory but lacks aligned club data. Rohan 1 05 remains ambiguous. Lucas 04 still has a large carry residual despite close pixel agreement. See [tracking audit](reports/projective_ball_tracking.md).
+
+Seven radar-labeled swings lack aligned club IMU. There are no stored independent point labels for the six newly recovered flights. The two Eduardo edge exits have six measured samples each.

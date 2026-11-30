@@ -28,12 +28,14 @@ class QualityRoutedRegressor(RegressorMixin,BaseEstimator):
   from sklearn.impute import SimpleImputer
   from sklearn.preprocessing import StandardScaler
   from sklearn.dummy import DummyRegressor
-  from sklearn.ensemble import ExtraTreesRegressor
+  from sklearn.ensemble import ExtraTreesRegressor,GradientBoostingRegressor,RandomForestRegressor
   from sklearn.svm import SVR
   from sklearn.compose import TransformedTargetRegressor
   if name=='mean':e=DummyRegressor(strategy='mean')
   elif name.startswith('ridge'):e=Ridge(alpha=float(name[5:]))
   elif name.startswith('svr'):e=TransformedTargetRegressor(regressor=SVR(C=float(name[3:]),epsilon=.1),transformer=StandardScaler())
+  elif name=='rf3':e=RandomForestRegressor(n_estimators=150,min_samples_leaf=3,random_state=396,n_jobs=1)
+  elif name=='gbr2':e=GradientBoostingRegressor(max_depth=2,n_estimators=80,learning_rate=0.05,random_state=396)
   else:e=ExtraTreesRegressor(n_estimators=150,min_samples_leaf=4,random_state=396,n_jobs=1)
   return make_pipeline(SimpleImputer(strategy='median',add_indicator=True,keep_empty_features=True),StandardScaler(),e)
  @staticmethod

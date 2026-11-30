@@ -1,0 +1,226 @@
+{
+  "Flat carry|All targets \u00b7 nested LOGO": [
+    {
+      "feature": "proj_vy",
+      "increase": 17.306
+    },
+    {
+      "feature": "proj_depth_rate",
+      "increase": 0.857
+    }
+  ],
+  "Flat carry|Club fusion \u00b7 LOGO": [
+    {
+      "feature": "ball_rise_px",
+      "increase": 7.145
+    },
+    {
+      "feature": "ball_angle_deg",
+      "increase": 6.055
+    },
+    {
+      "feature": "ball_lateral_dx_px",
+      "increase": 4.736
+    }
+  ],
+  "Flat carry|Launch video \u00b7 LOGO": [
+    {
+      "feature": "abs_angle_deg",
+      "increase": 4.349
+    },
+    {
+      "feature": "ball_rise_px",
+      "increase": 3.059
+    },
+    {
+      "feature": "ball_speed_px_s",
+      "increase": 2.072
+    }
+  ],
+  "Total distance|All targets \u00b7 nested LOGO": [
+    {
+      "feature": "proj_vy",
+      "increase": 6.857
+    },
+    {
+      "feature": "proj_depth_rate",
+      "increase": 2.492
+    }
+  ],
+  "Ball speed|All targets \u00b7 nested LOGO": [
+    {
+      "feature": "proj_vy",
+      "increase": 1.344
+    },
+    {
+      "feature": "proj_depth_rate",
+      "increase": 1.04
+    }
+  ],
+  "Ball speed|Launch video \u00b7 LOGO": [
+    {
+      "feature": "abs_angle_deg",
+      "increase": 0.292
+    },
+    {
+      "feature": "ball_rise_px",
+      "increase": 0.236
+    },
+    {
+      "feature": "ball_duration_s",
+      "increase": 0.203
+    }
+  ],
+  "Launch angle|All targets \u00b7 nested LOGO": [
+    {
+      "feature": "proj_vy",
+      "increase": 3.171
+    },
+    {
+      "feature": "proj_depth_rate",
+      "increase": 1.982
+    }
+  ],
+  "Launch angle|Launch video \u00b7 LOGO": [
+    {
+      "feature": "ball_rise_px",
+      "increase": 1.467
+    },
+    {
+      "feature": "ball_duration_s",
+      "increase": 0.945
+    },
+    {
+      "feature": "ball_speed_px_s",
+      "increase": 0.743
+    }
+  ],
+  "Launch direction|All targets \u00b7 nested LOGO": [
+    {
+      "feature": "fit_dx_050",
+      "increase": 0.379
+    },
+    {
+      "feature": "proj_vx",
+      "increase": 0.299
+    },
+    {
+      "feature": "fit_dx_030",
+      "increase": 0.284
+    }
+  ],
+  "Launch direction|Club fusion \u00b7 LOGO": [
+    {
+      "feature": "ball_angle_deg",
+      "increase": 1.956
+    }
+  ],
+  "Launch direction|Launch video \u00b7 LOGO": [
+    {
+      "feature": "ball_angle_deg",
+      "increase": 0.857
+    },
+    {
+      "feature": "ball_lateral_dx_px",
+      "increase": 0.667
+    },
+    {
+      "feature": "abs_angle_deg",
+      "increase": 0.369
+    }
+  ],
+  "Curve|All targets \u00b7 nested LOGO": [
+    {
+      "feature": "launch_dx_080",
+      "increase": 1.714
+    },
+    {
+      "feature": "launch_rise_060",
+      "increase": 1.215
+    },
+    {
+      "feature": "launch_dx_060",
+      "increase": 1.093
+    }
+  ],
+  "Curve|Club fusion \u00b7 LOGO": [
+    {
+      "feature": "path_tilt_ratio",
+      "increase": 0.411
+    },
+    {
+      "feature": "roll_closure_ratio",
+      "increase": 0.341
+    },
+    {
+      "feature": "dynamic_face_angle_deg",
+      "increase": 0.022
+    }
+  ],
+  "Carry side|All targets \u00b7 nested LOGO": [
+    {
+      "feature": "launch_dx_040",
+      "increase": 3.476
+    },
+    {
+      "feature": "launch_rise_080",
+      "increase": 2.698
+    },
+    {
+      "feature": "launch_rise_020",
+      "increase": 2.521
+    }
+  ],
+  "Carry side|Club fusion \u00b7 LOGO": [
+    {
+      "feature": "ball_lateral_dx_px",
+      "increase": 7.136
+    },
+    {
+      "feature": "ball_angle_deg",
+      "increase": 3.856
+    },
+    {
+      "feature": "ball_speed_px_s",
+      "increase": 3.85
+    }
+  ],
+  "Apex height|All targets \u00b7 nested LOGO": [
+    {
+      "feature": "proj_vy",
+      "increase": 12.501
+    },
+    {
+      "feature": "proj_depth_rate",
+      "increase": 0.562
+    }
+  ],
+  "Landing angle|All targets \u00b7 nested LOGO": [
+    {
+      "feature": "proj_vy",
+      "increase": 5.646
+    },
+    {
+      "feature": "proj_depth_rate",
+      "increase": 0.564
+    },
+    {
+      "feature": "proj_angle",
+      "increase": 0.413
+    }
+  ],
+  "Hang time|All targets \u00b7 nested LOGO": [
+    {
+      "feature": "proj_vy",
+      "increase": 0.362
+    },
+    {
+      "feature": "club_gyro_p95",
+      "increase": 0.025
+    },
+    {
+      "feature": "proj_angle",
+      "increase": 0.01
+    }
+  ]
+}

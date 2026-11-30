@@ -1,0 +1,7571 @@
+{
+  "basis": "Approximate visual readings at frame zero of the 540 by 960 review clips; display guides only.",
+  "shots": {
+    "sid_1_01": {
+      "clip_sha256": "d77207b7e8489c435546797a48f9515e1e280fa3f7c78b2e9348df1c15d81b58",
+      "start": 42.047958,
+      "source_sha256": "f7f148dadb5cad2e316cdd938d863ab422ffde60e589db47865650febb0d7510",
+      "guide": {
+        "hosel": [
+          334,
+          785
+        ],
+        "toe": [
+          355,
+          782
+        ],
+        "grip": [
+          196,
+          569
+        ],
+        "shoulder": [
+          200,
+          424
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 43,
+          "line": [
+            [
+              180,
+              450
+            ],
+            [
+              40,
+              180
+            ]
+          ]
+        },
+        "2": {
+          "frame": 50,
+          "line": [
+            [
+              160,
+              308
+            ],
+            [
+              144,
+              256
+            ]
+          ]
+        },
+        "5": {
+          "frame": 75,
+          "line": [
+            [
+              128,
+              342
+            ],
+            [
+              334,
+              468
+            ]
+          ]
+        },
+        "3": {
+          "frame": 57,
+          "line": [
+            [
+              219,
+              502
+            ],
+            [
+              123,
+              273
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        43,
+        50,
+        57,
+        60,
+        75
+      ],
+      "impact_face_review": {
+        "frame": 60,
+        "direction": "down_toward_ball_area",
+        "cue": "cap brim"
+      },
+      "top_trail_elbow": {
+        "frame": 50,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            146,
+            411
+          ],
+          [
+            127,
+            398
+          ],
+          [
+            137,
+            376
+          ]
+        ]
+      }
+    },
+    "sid_1_02": {
+      "clip_sha256": "266e1139e76dd3eb6958dbfb2dd36160c8e503059ad8fb0f8da9c28d5fc370ed",
+      "start": 62.041496,
+      "source_sha256": "f7f148dadb5cad2e316cdd938d863ab422ffde60e589db47865650febb0d7510",
+      "guide": {
+        "hosel": [
+          335,
+          785
+        ],
+        "toe": [
+          357,
+          782
+        ],
+        "grip": [
+          197,
+          567
+        ],
+        "shoulder": [
+          195,
+          425
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 44,
+          "line": [
+            [
+              157,
+              364
+            ],
+            [
+              28,
+              117
+            ]
+          ]
+        },
+        "2": {
+          "frame": 47,
+          "line": [
+            [
+              146,
+              301
+            ],
+            [
+              109,
+              222
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              223,
+              388
+            ],
+            [
+              309,
+              455
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        44,
+        47,
+        57,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "cap brim"
+      },
+      "top_trail_elbow": {
+        "frame": 47,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            154,
+            408
+          ],
+          [
+            135,
+            395
+          ],
+          [
+            145,
+            373
+          ]
+        ]
+      }
+    },
+    "sid_1_03": {
+      "clip_sha256": "71c2ef4f517a83dc6d8e76f677d86d2f7057628a3f0515c7389cc39a80a57bf5",
+      "start": 95.538787,
+      "source_sha256": "f7f148dadb5cad2e316cdd938d863ab422ffde60e589db47865650febb0d7510",
+      "guide": {
+        "hosel": [
+          334,
+          784
+        ],
+        "toe": [
+          355,
+          780
+        ],
+        "grip": [
+          190,
+          551
+        ],
+        "shoulder": [
+          200,
+          419
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 45,
+          "line": [
+            [
+              164,
+              357
+            ],
+            [
+              37,
+              124
+            ]
+          ]
+        },
+        "2": {
+          "frame": 48,
+          "line": [
+            [
+              154,
+              300
+            ],
+            [
+              121,
+              234
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              205,
+              388
+            ],
+            [
+              302,
+              470
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        45,
+        48,
+        57,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "cap brim"
+      },
+      "top_trail_elbow": {
+        "frame": 48,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            156,
+            405
+          ],
+          [
+            137,
+            392
+          ],
+          [
+            147,
+            370
+          ]
+        ]
+      }
+    },
+    "sid_1_04": {
+      "clip_sha256": "5cc72a33c1215ad8780b11c7ab64dc9fdd88cee96d0f46e61a0a13c9430e528b",
+      "start": 113.426229,
+      "source_sha256": "f7f148dadb5cad2e316cdd938d863ab422ffde60e589db47865650febb0d7510",
+      "guide": {
+        "hosel": [
+          334,
+          785
+        ],
+        "toe": [
+          356,
+          780
+        ],
+        "grip": [
+          188,
+          555
+        ],
+        "shoulder": [
+          202,
+          422
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 42,
+          "line": [
+            [
+              176,
+              424
+            ],
+            [
+              74,
+              226
+            ]
+          ]
+        },
+        "2": {
+          "frame": 49,
+          "line": [
+            [
+              160,
+              302
+            ],
+            [
+              141,
+              238
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              231,
+              399
+            ],
+            [
+              309,
+              466
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        42,
+        49,
+        57,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "cap brim"
+      },
+      "top_trail_elbow": {
+        "frame": 49,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            155,
+            407
+          ],
+          [
+            136,
+            394
+          ],
+          [
+            146,
+            372
+          ]
+        ]
+      }
+    },
+    "sid_1_05": {
+      "clip_sha256": "53b4885177573ff7e34563dbc33598f9f0b2d2e1b8173dd37c674ae662d42365",
+      "start": 132.875719,
+      "source_sha256": "f7f148dadb5cad2e316cdd938d863ab422ffde60e589db47865650febb0d7510",
+      "guide": {
+        "hosel": [
+          339,
+          786
+        ],
+        "toe": [
+          359,
+          783
+        ],
+        "grip": [
+          194,
+          560
+        ],
+        "shoulder": [
+          206,
+          422
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 42,
+          "line": [
+            [
+              171,
+              406
+            ],
+            [
+              51,
+              193
+            ]
+          ]
+        },
+        "2": {
+          "frame": 48,
+          "line": [
+            [
+              148,
+              280
+            ],
+            [
+              116,
+              218
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              242,
+              414
+            ],
+            [
+              313,
+              470
+            ]
+          ]
+        },
+        "3": {
+          "frame": 57,
+          "line": [
+            [
+              237,
+              532
+            ],
+            [
+              155,
+              363
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        42,
+        48,
+        57,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "cap brim"
+      },
+      "top_trail_elbow": {
+        "frame": 48,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            158,
+            405
+          ],
+          [
+            139,
+            392
+          ],
+          [
+            149,
+            370
+          ]
+        ]
+      }
+    },
+    "sid_1_06": {
+      "clip_sha256": "eb1e2e1892bce60ba5c93d001cfcb72c9a688d090ef599af96c9a9fe2195eeb4",
+      "start": 154.330705,
+      "source_sha256": "f7f148dadb5cad2e316cdd938d863ab422ffde60e589db47865650febb0d7510",
+      "guide": {
+        "hosel": [
+          341,
+          783
+        ],
+        "toe": [
+          360,
+          780
+        ],
+        "grip": [
+          198,
+          558
+        ],
+        "shoulder": [
+          201,
+          423
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 44,
+          "line": [
+            [
+              172,
+              382
+            ],
+            [
+              78,
+              183
+            ]
+          ]
+        },
+        "2": {
+          "frame": 48,
+          "line": [
+            [
+              159,
+              306
+            ],
+            [
+              129,
+              237
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              223,
+              399
+            ],
+            [
+              305,
+              481
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        44,
+        48,
+        57,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "cap brim"
+      },
+      "top_trail_elbow": {
+        "frame": 48,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            161,
+            411
+          ],
+          [
+            142,
+            398
+          ],
+          [
+            152,
+            376
+          ]
+        ]
+      }
+    },
+    "sid_1_07": {
+      "clip_sha256": "4742ec716961e3aefd8f48ecbca6b96c0efc4236b1eaeb93f28072e761b34325",
+      "start": 175.160947,
+      "source_sha256": "f7f148dadb5cad2e316cdd938d863ab422ffde60e589db47865650febb0d7510",
+      "guide": {
+        "hosel": [
+          336,
+          783
+        ],
+        "toe": [
+          355,
+          779
+        ],
+        "grip": [
+          199,
+          569
+        ],
+        "shoulder": [
+          198,
+          427
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 42,
+          "line": [
+            [
+              165,
+              381
+            ],
+            [
+              75,
+              195
+            ]
+          ]
+        },
+        "2": {
+          "frame": 49,
+          "line": [
+            [
+              149,
+              324
+            ],
+            [
+              142,
+              295
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              231,
+              403
+            ],
+            [
+              302,
+              478
+            ]
+          ]
+        },
+        "3": {
+          "frame": 56,
+          "line": [
+            [
+              237,
+              526
+            ],
+            [
+              144,
+              345
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        42,
+        49,
+        56,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "cap brim"
+      },
+      "top_trail_elbow": {
+        "frame": 49,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            149,
+            406
+          ],
+          [
+            130,
+            393
+          ],
+          [
+            140,
+            371
+          ]
+        ]
+      }
+    },
+    "sid_1_08": {
+      "clip_sha256": "af31a2424382833a82736c8a29f4f78015315e5bfbd7a5dab236ccbdf2433377",
+      "start": 192.897473,
+      "source_sha256": "f7f148dadb5cad2e316cdd938d863ab422ffde60e589db47865650febb0d7510",
+      "guide": {
+        "hosel": [
+          337,
+          787
+        ],
+        "toe": [
+          359,
+          782
+        ],
+        "grip": [
+          196,
+          573
+        ],
+        "shoulder": [
+          199,
+          424
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 41,
+          "line": [
+            [
+              177,
+              432
+            ],
+            [
+              77,
+              232
+            ]
+          ]
+        },
+        "2": {
+          "frame": 49,
+          "line": [
+            [
+              149,
+              324
+            ],
+            [
+              142,
+              298
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              235,
+              395
+            ],
+            [
+              309,
+              466
+            ]
+          ]
+        },
+        "3": {
+          "frame": 56,
+          "line": [
+            [
+              240,
+              524
+            ],
+            [
+              141,
+              294
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        41,
+        49,
+        56,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "cap brim"
+      },
+      "top_trail_elbow": {
+        "frame": 49,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            149,
+            404
+          ],
+          [
+            130,
+            391
+          ],
+          [
+            140,
+            369
+          ]
+        ]
+      }
+    },
+    "sid_1_09": {
+      "clip_sha256": "edc9824b0afd3e428e3a185c72aa157c6e7b4a75a475eaef990d0125e98368a0",
+      "start": 214.23175,
+      "source_sha256": "f7f148dadb5cad2e316cdd938d863ab422ffde60e589db47865650febb0d7510",
+      "guide": {
+        "hosel": [
+          339,
+          784
+        ],
+        "toe": [
+          361,
+          779
+        ],
+        "grip": [
+          195,
+          565
+        ],
+        "shoulder": [
+          196,
+          422
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 43,
+          "line": [
+            [
+              172,
+              382
+            ],
+            [
+              91,
+              229
+            ]
+          ]
+        },
+        "2": {
+          "frame": 47,
+          "line": [
+            [
+              144,
+              279
+            ],
+            [
+              106,
+              215
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              223,
+              384
+            ],
+            [
+              317,
+              463
+            ]
+          ]
+        },
+        "3": {
+          "frame": 56,
+          "line": [
+            [
+              235,
+              521
+            ],
+            [
+              128,
+              286
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        43,
+        47,
+        56,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "cap brim"
+      },
+      "top_trail_elbow": {
+        "frame": 47,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            157,
+            409
+          ],
+          [
+            138,
+            396
+          ],
+          [
+            148,
+            374
+          ]
+        ]
+      }
+    },
+    "sid_1_10": {
+      "clip_sha256": "1e98787e3de26863ff878e949b65901d37bd3362e421e273d4ed57c516abc74b",
+      "start": 236.856078,
+      "source_sha256": "f7f148dadb5cad2e316cdd938d863ab422ffde60e589db47865650febb0d7510",
+      "guide": {
+        "hosel": [
+          333,
+          786
+        ],
+        "toe": [
+          356,
+          782
+        ],
+        "grip": [
+          192,
+          564
+        ],
+        "shoulder": [
+          185,
+          423
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 44,
+          "line": [
+            [
+              163,
+              379
+            ],
+            [
+              65,
+              174
+            ]
+          ]
+        },
+        "2": {
+          "frame": 49,
+          "line": [
+            [
+              147,
+              291
+            ],
+            [
+              121,
+              238
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              223,
+              407
+            ],
+            [
+              302,
+              478
+            ]
+          ]
+        },
+        "3": {
+          "frame": 57,
+          "line": [
+            [
+              232,
+              521
+            ],
+            [
+              139,
+              363
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        44,
+        49,
+        57,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "cap brim"
+      },
+      "top_trail_elbow": {
+        "frame": 49,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            147,
+            400
+          ],
+          [
+            128,
+            387
+          ],
+          [
+            138,
+            365
+          ]
+        ]
+      }
+    },
+    "sid_1_11": {
+      "clip_sha256": "ac2404c60daeed1d26843c3a73f1431f2622198fe10e5f0f9a67da5f95f4239e",
+      "start": 256.275793,
+      "source_sha256": "f7f148dadb5cad2e316cdd938d863ab422ffde60e589db47865650febb0d7510",
+      "guide": {
+        "hosel": [
+          340,
+          783
+        ],
+        "toe": [
+          361,
+          779
+        ],
+        "grip": [
+          192,
+          552
+        ],
+        "shoulder": [
+          212,
+          418
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 44,
+          "line": [
+            [
+              172,
+              379
+            ],
+            [
+              84,
+              174
+            ]
+          ]
+        },
+        "2": {
+          "frame": 49,
+          "line": [
+            [
+              156,
+              295
+            ],
+            [
+              130,
+              238
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              227,
+              403
+            ],
+            [
+              302,
+              466
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        44,
+        49,
+        57,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "cap brim"
+      },
+      "top_trail_elbow": {
+        "frame": 49,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            158,
+            402
+          ],
+          [
+            139,
+            389
+          ],
+          [
+            149,
+            367
+          ]
+        ]
+      }
+    },
+    "sid_1_12": {
+      "clip_sha256": "be3cbe93e29bc16ff8617947d77706969a8f61b17f55a0912d3b4eacaa5e3571",
+      "start": 274.193983,
+      "source_sha256": "f7f148dadb5cad2e316cdd938d863ab422ffde60e589db47865650febb0d7510",
+      "guide": {
+        "hosel": [
+          336,
+          781
+        ],
+        "toe": [
+          357,
+          778
+        ],
+        "grip": [
+          185,
+          545
+        ],
+        "shoulder": [
+          205,
+          418
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 44,
+          "line": [
+            [
+              164,
+              382
+            ],
+            [
+              42,
+              139
+            ]
+          ]
+        },
+        "2": {
+          "frame": 49,
+          "line": [
+            [
+              155,
+              298
+            ],
+            [
+              130,
+              247
+            ]
+          ]
+        },
+        "5": {
+          "frame": 75,
+          "line": [
+            [
+              227,
+              399
+            ],
+            [
+              317,
+              470
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        44,
+        49,
+        58,
+        60,
+        75
+      ],
+      "impact_face_review": {
+        "frame": 60,
+        "direction": "down_toward_ball_area",
+        "cue": "cap brim"
+      },
+      "top_trail_elbow": {
+        "frame": 49,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            157,
+            406
+          ],
+          [
+            138,
+            393
+          ],
+          [
+            148,
+            371
+          ]
+        ]
+      }
+    },
+    "sid_1_13": {
+      "clip_sha256": "d821ba64a7fec22ebf01debee3bf9744bc26ee3475babb7585e62c8fe1ec0e48",
+      "start": 294.12779,
+      "source_sha256": "f7f148dadb5cad2e316cdd938d863ab422ffde60e589db47865650febb0d7510",
+      "guide": {
+        "hosel": [
+          339,
+          785
+        ],
+        "toe": [
+          359,
+          781
+        ],
+        "grip": [
+          192,
+          558
+        ],
+        "shoulder": [
+          199,
+          417
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 45,
+          "line": [
+            [
+              149,
+              380
+            ],
+            [
+              97,
+              276
+            ]
+          ]
+        },
+        "2": {
+          "frame": 49,
+          "line": [
+            [
+              153,
+              292
+            ],
+            [
+              130,
+              237
+            ]
+          ]
+        },
+        "5": {
+          "frame": 75,
+          "line": [
+            [
+              235,
+              418
+            ],
+            [
+              317,
+              489
+            ]
+          ]
+        },
+        "3": {
+          "frame": 57,
+          "line": [
+            [
+              237,
+              521
+            ],
+            [
+              141,
+              286
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        45,
+        49,
+        57,
+        60,
+        75
+      ],
+      "impact_face_review": {
+        "frame": 60,
+        "direction": "down_toward_ball_area",
+        "cue": "cap brim"
+      },
+      "top_trail_elbow": {
+        "frame": 49,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            154,
+            400
+          ],
+          [
+            135,
+            387
+          ],
+          [
+            145,
+            365
+          ]
+        ]
+      }
+    },
+    "sid_1_14": {
+      "clip_sha256": "c818db2b93a6b9f60d657636424f3af860009bb6b49fef8f8fc5328c21e77ab6",
+      "start": 312.469338,
+      "source_sha256": "f7f148dadb5cad2e316cdd938d863ab422ffde60e589db47865650febb0d7510",
+      "guide": {
+        "hosel": [
+          335,
+          784
+        ],
+        "toe": [
+          358,
+          777
+        ],
+        "grip": [
+          181,
+          550
+        ],
+        "shoulder": [
+          207,
+          422
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 47,
+          "line": [
+            [
+              158,
+              318
+            ],
+            [
+              120,
+              234
+            ]
+          ]
+        },
+        "2": {
+          "frame": 49,
+          "line": [
+            [
+              157,
+              299
+            ],
+            [
+              134,
+              246
+            ]
+          ]
+        },
+        "5": {
+          "frame": 75,
+          "line": [
+            [
+              220,
+              399
+            ],
+            [
+              317,
+              474
+            ]
+          ]
+        },
+        "3": {
+          "frame": 58,
+          "line": [
+            [
+              256,
+              580
+            ],
+            [
+              267,
+              647
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        47,
+        49,
+        58,
+        60,
+        75
+      ],
+      "impact_face_review": {
+        "frame": 60,
+        "direction": "down_toward_ball_area",
+        "cue": "cap brim"
+      },
+      "top_trail_elbow": {
+        "frame": 49,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            170,
+            406
+          ],
+          [
+            151,
+            393
+          ],
+          [
+            161,
+            371
+          ]
+        ]
+      }
+    },
+    "sid_1_15": {
+      "clip_sha256": "3eaaa5e65fcf28c276bcbdd700754ce3f3eefcb5a0f5b11af072726bdc22f84d",
+      "start": 337.421906,
+      "source_sha256": "f7f148dadb5cad2e316cdd938d863ab422ffde60e589db47865650febb0d7510",
+      "guide": {
+        "hosel": [
+          340,
+          784
+        ],
+        "toe": [
+          360,
+          779
+        ],
+        "grip": [
+          181,
+          540
+        ],
+        "shoulder": [
+          195,
+          418
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 42,
+          "line": [
+            [
+              163,
+              382
+            ],
+            [
+              59,
+              139
+            ]
+          ]
+        },
+        "2": {
+          "frame": 47,
+          "line": [
+            [
+              146,
+              283
+            ],
+            [
+              105,
+              201
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              235,
+              418
+            ],
+            [
+              302,
+              485
+            ]
+          ]
+        },
+        "3": {
+          "frame": 56,
+          "line": [
+            [
+              237,
+              526
+            ],
+            [
+              133,
+              283
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        42,
+        47,
+        56,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "cap brim"
+      },
+      "top_trail_elbow": {
+        "frame": 47,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            153,
+            409
+          ],
+          [
+            134,
+            396
+          ],
+          [
+            144,
+            374
+          ]
+        ]
+      }
+    },
+    "sid_1_16": {
+      "clip_sha256": "c5a4942e9dd36752e0d9115cdbde3e9131b6ddfbea746462af0b87dd54705854",
+      "start": 358.222457,
+      "source_sha256": "f7f148dadb5cad2e316cdd938d863ab422ffde60e589db47865650febb0d7510",
+      "guide": {
+        "hosel": [
+          339,
+          784
+        ],
+        "toe": [
+          359,
+          779
+        ],
+        "grip": [
+          193,
+          564
+        ],
+        "shoulder": [
+          198,
+          424
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 43,
+          "line": [
+            [
+              168,
+              379
+            ],
+            [
+              72,
+              181
+            ]
+          ]
+        },
+        "2": {
+          "frame": 48,
+          "line": [
+            [
+              155,
+              302
+            ],
+            [
+              131,
+              251
+            ]
+          ]
+        },
+        "5": {
+          "frame": 73,
+          "line": [
+            [
+              235,
+              384
+            ],
+            [
+              302,
+              440
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        43,
+        48,
+        56,
+        58,
+        73
+      ],
+      "impact_face_review": {
+        "frame": 58,
+        "direction": "down_toward_ball_area",
+        "cue": "cap brim"
+      },
+      "top_trail_elbow": {
+        "frame": 48,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            159,
+            406
+          ],
+          [
+            140,
+            393
+          ],
+          [
+            150,
+            371
+          ]
+        ]
+      }
+    },
+    "sid_1_17": {
+      "clip_sha256": "4197babbc797037bb9d7df886c075344679a00f1a9ffec5fec7863e50c02394a",
+      "start": 375.777977,
+      "source_sha256": "f7f148dadb5cad2e316cdd938d863ab422ffde60e589db47865650febb0d7510",
+      "guide": {
+        "hosel": [
+          343,
+          782
+        ],
+        "toe": [
+          365,
+          778
+        ],
+        "grip": [
+          202,
+          562
+        ],
+        "shoulder": [
+          212,
+          424
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 43,
+          "line": [
+            [
+              185,
+              410
+            ],
+            [
+              86,
+              197
+            ]
+          ]
+        },
+        "2": {
+          "frame": 50,
+          "line": [
+            [
+              149,
+              321
+            ],
+            [
+              138,
+              291
+            ]
+          ]
+        },
+        "5": {
+          "frame": 75,
+          "line": [
+            [
+              238,
+              392
+            ],
+            [
+              339,
+              470
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        43,
+        50,
+        58,
+        60,
+        75
+      ],
+      "impact_face_review": {
+        "frame": 60,
+        "direction": "down_toward_ball_area",
+        "cue": "cap brim"
+      },
+      "top_trail_elbow": {
+        "frame": 50,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            168,
+            399
+          ],
+          [
+            149,
+            386
+          ],
+          [
+            159,
+            364
+          ]
+        ]
+      }
+    },
+    "sid_1_18": {
+      "clip_sha256": "55b1827dc8d53dbea6495fa800d586588baf4b4175e13965260365c01adba28e",
+      "start": 393.504815,
+      "source_sha256": "f7f148dadb5cad2e316cdd938d863ab422ffde60e589db47865650febb0d7510",
+      "guide": {
+        "hosel": [
+          331,
+          785
+        ],
+        "toe": [
+          354,
+          781
+        ],
+        "grip": [
+          188,
+          555
+        ],
+        "shoulder": [
+          201,
+          420
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 44,
+          "line": [
+            [
+              167,
+              382
+            ],
+            [
+              60,
+              127
+            ]
+          ]
+        },
+        "2": {
+          "frame": 51,
+          "line": [
+            [
+              157,
+              289
+            ],
+            [
+              143,
+              239
+            ]
+          ]
+        },
+        "5": {
+          "frame": 75,
+          "line": [
+            [
+              242,
+              395
+            ],
+            [
+              320,
+              459
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        44,
+        51,
+        58,
+        60,
+        75
+      ],
+      "impact_face_review": {
+        "frame": 60,
+        "direction": "down_toward_ball_area",
+        "cue": "cap brim"
+      },
+      "top_trail_elbow": {
+        "frame": 51,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            155,
+            402
+          ],
+          [
+            136,
+            389
+          ],
+          [
+            146,
+            367
+          ]
+        ]
+      }
+    },
+    "rohan_1_01": {
+      "clip_sha256": "bc20f65add08b27d8181ce9b9ecbdab09d2dbaee6a1538f36f07d44342fde4ef",
+      "start": 29.428088,
+      "source_sha256": "8be38e3f8e20b174ae2210c22ae051aec036ee5a459e3665cad94b512c2a8484",
+      "guide": {
+        "hosel": [
+          330,
+          787
+        ],
+        "toe": [
+          353,
+          778
+        ],
+        "grip": [
+          156,
+          597
+        ],
+        "shoulder": [
+          176,
+          441
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 48,
+          "line": [
+            [
+              100,
+              515
+            ],
+            [
+              20,
+              443
+            ]
+          ]
+        },
+        "5": {
+          "frame": 90,
+          "line": [
+            [
+              164,
+              403
+            ],
+            [
+              216,
+              437
+            ]
+          ]
+        },
+        "3": {
+          "frame": 72,
+          "line": [
+            [
+              203,
+              545
+            ],
+            [
+              35,
+              323
+            ]
+          ]
+        }
+      },
+      "top_note": "At the change of direction, the club overlaps the grip and upper body in this view. Compare the clear shaft just before and just after this frame to see its route.",
+      "checkpoints": [
+        0,
+        48,
+        64,
+        72,
+        75,
+        90
+      ],
+      "impact_face_review": {
+        "frame": 75,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 64,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            60,
+            406
+          ],
+          [
+            35,
+            410
+          ],
+          [
+            42,
+            385
+          ]
+        ]
+      }
+    },
+    "rohan_1_02": {
+      "clip_sha256": "f40216ff42af6968a45fec15afff7e671c8c481331e645e5a177d22f5576d824",
+      "start": 44.473049,
+      "source_sha256": "8be38e3f8e20b174ae2210c22ae051aec036ee5a459e3665cad94b512c2a8484",
+      "guide": {
+        "hosel": [
+          350,
+          776
+        ],
+        "toe": [
+          372,
+          766
+        ],
+        "grip": [
+          152,
+          585
+        ],
+        "shoulder": [
+          180,
+          426
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 55,
+          "line": [
+            [
+              56,
+              377
+            ],
+            [
+              19,
+              265
+            ]
+          ]
+        },
+        "5": {
+          "frame": 89,
+          "line": [
+            [
+              175,
+              399
+            ],
+            [
+              261,
+              459
+            ]
+          ]
+        },
+        "3": {
+          "frame": 72,
+          "line": [
+            [
+              213,
+              566
+            ],
+            [
+              35,
+              377
+            ]
+          ]
+        }
+      },
+      "top_note": "At the change of direction, the club overlaps the grip and upper body in this view. Compare the clear shaft just before and just after this frame to see its route.",
+      "checkpoints": [
+        0,
+        55,
+        64,
+        72,
+        74,
+        89
+      ],
+      "impact_face_review": {
+        "frame": 74,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 64,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            57,
+            411
+          ],
+          [
+            32,
+            415
+          ],
+          [
+            39,
+            390
+          ]
+        ]
+      }
+    },
+    "rohan_1_03": {
+      "clip_sha256": "fd59d71febb38631c7e697307dfad8f285d81676ac79a615e89d7d50ef38b5f2",
+      "start": 63.498695,
+      "source_sha256": "8be38e3f8e20b174ae2210c22ae051aec036ee5a459e3665cad94b512c2a8484",
+      "guide": {
+        "hosel": [
+          348,
+          778
+        ],
+        "toe": [
+          369,
+          767
+        ],
+        "grip": [
+          160,
+          593
+        ],
+        "shoulder": [
+          180,
+          435
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 54,
+          "line": [
+            [
+              82,
+              464
+            ],
+            [
+              5,
+              382
+            ]
+          ]
+        },
+        "5": {
+          "frame": 90,
+          "line": [
+            [
+              182,
+              343
+            ],
+            [
+              298,
+              351
+            ]
+          ]
+        },
+        "3": {
+          "frame": 73,
+          "line": [
+            [
+              211,
+              540
+            ],
+            [
+              5,
+              334
+            ]
+          ]
+        }
+      },
+      "impact_frame": 75,
+      "checkpoints": [
+        0,
+        54,
+        66,
+        73,
+        75,
+        90
+      ],
+      "top_note": "At the change of direction, the club overlaps the grip and upper body in this view. Compare the clear shaft just before and just after this frame to see its route.",
+      "impact_face_review": {
+        "frame": 75,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 66,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            63,
+            407
+          ],
+          [
+            38,
+            411
+          ],
+          [
+            45,
+            386
+          ]
+        ]
+      }
+    },
+    "rohan_1_04": {
+      "clip_sha256": "84ab55ad5297b79cec16c43aa9c61f1568fc26e8243c6841d591aadf2dda8363",
+      "start": 85.850045,
+      "source_sha256": "8be38e3f8e20b174ae2210c22ae051aec036ee5a459e3665cad94b512c2a8484",
+      "guide": {
+        "hosel": [
+          337,
+          783
+        ],
+        "toe": [
+          360,
+          771
+        ],
+        "grip": [
+          166,
+          598
+        ],
+        "shoulder": [
+          179,
+          438
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 54,
+          "line": [
+            [
+              82,
+              464
+            ],
+            [
+              5,
+              382
+            ]
+          ]
+        },
+        "5": {
+          "frame": 89,
+          "line": [
+            [
+              205,
+              380
+            ],
+            [
+              257,
+              422
+            ]
+          ]
+        },
+        "3": {
+          "frame": 72,
+          "line": [
+            [
+              208,
+              569
+            ],
+            [
+              29,
+              398
+            ]
+          ]
+        }
+      },
+      "impact_frame": 74,
+      "checkpoints": [
+        0,
+        54,
+        64,
+        72,
+        74,
+        89
+      ],
+      "top_note": "At the change of direction, the club overlaps the grip and upper body in this view. Compare the clear shaft just before and just after this frame to see its route.",
+      "impact_face_review": {
+        "frame": 74,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 64,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            73,
+            415
+          ],
+          [
+            48,
+            419
+          ],
+          [
+            55,
+            394
+          ]
+        ]
+      }
+    },
+    "rohan_1_05": {
+      "clip_sha256": "84cb137d88fe6badd3a9f41beb41af5f4750cd09f3e6585c6742e20c78dae4a3",
+      "start": 107.153578,
+      "source_sha256": "8be38e3f8e20b174ae2210c22ae051aec036ee5a459e3665cad94b512c2a8484",
+      "guide": {
+        "hosel": [
+          338,
+          785
+        ],
+        "toe": [
+          359,
+          773
+        ],
+        "grip": [
+          165,
+          584
+        ],
+        "shoulder": [
+          183,
+          431
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 54,
+          "line": [
+            [
+              82,
+              464
+            ],
+            [
+              5,
+              382
+            ]
+          ]
+        },
+        "5": {
+          "frame": 89,
+          "line": [
+            [
+              171,
+              339
+            ],
+            [
+              287,
+              358
+            ]
+          ]
+        },
+        "3": {
+          "frame": 72,
+          "line": [
+            [
+              213,
+              545
+            ],
+            [
+              13,
+              342
+            ]
+          ]
+        }
+      },
+      "impact_frame": 74,
+      "checkpoints": [
+        0,
+        54,
+        64,
+        72,
+        74,
+        89
+      ],
+      "top_note": "At the change of direction, the club overlaps the grip and upper body in this view. Compare the clear shaft just before and just after this frame to see its route.",
+      "impact_face_review": {
+        "frame": 74,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 64,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            70,
+            416
+          ],
+          [
+            45,
+            420
+          ],
+          [
+            52,
+            395
+          ]
+        ]
+      }
+    },
+    "rohan_2_01": {
+      "clip_sha256": "c1ba4cff3243589018bf32e8d2b70f4d199f5e216ec0dc116949d54703290707",
+      "start": 31.872533,
+      "source_sha256": "e75a30baeb35afab750732f38c125590d8405671b926bf168ea8cf93242dc14e",
+      "guide": {
+        "hosel": [
+          334,
+          788
+        ],
+        "toe": [
+          356,
+          775
+        ],
+        "grip": [
+          159,
+          595
+        ],
+        "shoulder": [
+          173,
+          438
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 27,
+          "line": [
+            [
+              56,
+              388
+            ],
+            [
+              7,
+              268
+            ]
+          ]
+        },
+        "5": {
+          "frame": 61,
+          "line": [
+            [
+              179,
+              392
+            ],
+            [
+              238,
+              474
+            ]
+          ]
+        },
+        "3": {
+          "frame": 44,
+          "line": [
+            [
+              203,
+              564
+            ],
+            [
+              48,
+              409
+            ]
+          ]
+        }
+      },
+      "top_note": "At the change of direction, the club overlaps the grip and upper body in this view. Compare the clear shaft just before and just after this frame to see its route.",
+      "checkpoints": [
+        0,
+        27,
+        36,
+        44,
+        46,
+        61
+      ],
+      "impact_face_review": {
+        "frame": 46,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 36,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            65,
+            411
+          ],
+          [
+            40,
+            415
+          ],
+          [
+            47,
+            390
+          ]
+        ]
+      }
+    },
+    "rohan_2_02": {
+      "clip_sha256": "890f83d87f0843454d5346a359811bec5020875eb01a6cba60c93a90287454e1",
+      "start": 100.824118,
+      "source_sha256": "e75a30baeb35afab750732f38c125590d8405671b926bf168ea8cf93242dc14e",
+      "guide": {
+        "hosel": [
+          346,
+          788
+        ],
+        "toe": [
+          368,
+          777
+        ],
+        "grip": [
+          172,
+          600
+        ],
+        "shoulder": [
+          191,
+          442
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 27,
+          "line": [
+            [
+              67,
+              377
+            ],
+            [
+              22,
+              261
+            ]
+          ]
+        },
+        "5": {
+          "frame": 61,
+          "line": [
+            [
+              175,
+              358
+            ],
+            [
+              253,
+              380
+            ]
+          ]
+        },
+        "3": {
+          "frame": 44,
+          "line": [
+            [
+              221,
+              596
+            ],
+            [
+              280,
+              684
+            ]
+          ]
+        }
+      },
+      "top_note": "At the change of direction, the club overlaps the grip and upper body in this view. Compare the clear shaft just before and just after this frame to see its route.",
+      "checkpoints": [
+        0,
+        27,
+        35,
+        44,
+        46,
+        61
+      ],
+      "impact_face_review": {
+        "frame": 46,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 35,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            79,
+            423
+          ],
+          [
+            54,
+            427
+          ],
+          [
+            61,
+            402
+          ]
+        ]
+      }
+    },
+    "rohan_2_03": {
+      "clip_sha256": "6c33e6aa405e5053d0cc26941f9082a811070ee1896f202c8bb692b6d76dba28",
+      "start": 115.769469,
+      "source_sha256": "e75a30baeb35afab750732f38c125590d8405671b926bf168ea8cf93242dc14e",
+      "guide": {
+        "hosel": [
+          340,
+          789
+        ],
+        "toe": [
+          360,
+          778
+        ],
+        "grip": [
+          163,
+          596
+        ],
+        "shoulder": [
+          181,
+          438
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 27,
+          "line": [
+            [
+              48,
+              369
+            ],
+            [
+              19,
+              265
+            ]
+          ]
+        },
+        "5": {
+          "frame": 61,
+          "line": [
+            [
+              130,
+              343
+            ],
+            [
+              205,
+              392
+            ]
+          ]
+        },
+        "3": {
+          "frame": 43,
+          "line": [
+            [
+              208,
+              566
+            ],
+            [
+              75,
+              494
+            ]
+          ]
+        }
+      },
+      "top_note": "At the change of direction, the club overlaps the grip and upper body in this view. Compare the clear shaft just before and just after this frame to see its route.",
+      "checkpoints": [
+        0,
+        27,
+        36,
+        43,
+        45,
+        61
+      ],
+      "impact_face_review": {
+        "frame": 45,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 36,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            63,
+            412
+          ],
+          [
+            38,
+            416
+          ],
+          [
+            45,
+            391
+          ]
+        ]
+      }
+    },
+    "rohan_2_04": {
+      "clip_sha256": "fb590d255f3839e19dcbf19ee4b0e047c1c01de2eb14162befb82f3caa75721a",
+      "start": 136.600245,
+      "source_sha256": "e75a30baeb35afab750732f38c125590d8405671b926bf168ea8cf93242dc14e",
+      "guide": {
+        "hosel": [
+          344,
+          788
+        ],
+        "toe": [
+          368,
+          777
+        ],
+        "grip": [
+          175,
+          603
+        ],
+        "shoulder": [
+          182,
+          442
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 25,
+          "line": [
+            [
+              63,
+              422
+            ],
+            [
+              7,
+              309
+            ]
+          ]
+        },
+        "5": {
+          "frame": 60,
+          "line": [
+            [
+              182,
+              328
+            ],
+            [
+              279,
+              339
+            ]
+          ]
+        },
+        "3": {
+          "frame": 42,
+          "line": [
+            [
+              195,
+              534
+            ],
+            [
+              5,
+              310
+            ]
+          ]
+        }
+      },
+      "top_note": "At the change of direction, the club overlaps the grip and upper body in this view. Compare the clear shaft just before and just after this frame to see its route.",
+      "checkpoints": [
+        0,
+        25,
+        34,
+        42,
+        45,
+        60
+      ],
+      "impact_face_review": {
+        "frame": 45,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 34,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            67,
+            423
+          ],
+          [
+            42,
+            427
+          ],
+          [
+            49,
+            402
+          ]
+        ]
+      }
+    },
+    "rohan_2_05": {
+      "clip_sha256": "2722c40863b6bbbbb30ffa998599105ca7793fc769d7206cb1bcddae5f5bb9b5",
+      "start": 156.29226,
+      "source_sha256": "e75a30baeb35afab750732f38c125590d8405671b926bf168ea8cf93242dc14e",
+      "guide": {
+        "hosel": [
+          359,
+          790
+        ],
+        "toe": [
+          380,
+          777
+        ],
+        "grip": [
+          182,
+          603
+        ],
+        "shoulder": [
+          198,
+          441
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 27,
+          "line": [
+            [
+              67,
+              373
+            ],
+            [
+              22,
+              253
+            ]
+          ]
+        },
+        "5": {
+          "frame": 61,
+          "line": [
+            [
+              223,
+              377
+            ],
+            [
+              302,
+              422
+            ]
+          ]
+        },
+        "3": {
+          "frame": 44,
+          "line": [
+            [
+              227,
+              569
+            ],
+            [
+              115,
+              481
+            ]
+          ]
+        }
+      },
+      "top_note": "At the change of direction, the club overlaps the grip and upper body in this view. Compare the clear shaft just before and just after this frame to see its route.",
+      "checkpoints": [
+        0,
+        27,
+        36,
+        44,
+        46,
+        61
+      ],
+      "impact_face_review": {
+        "frame": 46,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 36,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            84,
+            412
+          ],
+          [
+            59,
+            416
+          ],
+          [
+            66,
+            391
+          ]
+        ]
+      }
+    },
+    "rohan_2_06": {
+      "clip_sha256": "6c20fe790b016242de30685198213e9f6620b1bdefddfc977d4a60aaca2c4d20",
+      "start": 174.371943,
+      "source_sha256": "e75a30baeb35afab750732f38c125590d8405671b926bf168ea8cf93242dc14e",
+      "guide": {
+        "hosel": [
+          339,
+          786
+        ],
+        "toe": [
+          359,
+          776
+        ],
+        "grip": [
+          170,
+          594
+        ],
+        "shoulder": [
+          185,
+          438
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 26,
+          "line": [
+            [
+              60,
+              369
+            ],
+            [
+              34,
+              265
+            ]
+          ]
+        },
+        "5": {
+          "frame": 60,
+          "line": [
+            [
+              194,
+              343
+            ],
+            [
+              302,
+              373
+            ]
+          ]
+        },
+        "3": {
+          "frame": 43,
+          "line": [
+            [
+              219,
+              561
+            ],
+            [
+              99,
+              481
+            ]
+          ]
+        }
+      },
+      "top_note": "At the change of direction, the club overlaps the grip and upper body in this view. Compare the clear shaft just before and just after this frame to see its route.",
+      "checkpoints": [
+        0,
+        26,
+        35,
+        43,
+        45,
+        60
+      ],
+      "impact_face_review": {
+        "frame": 45,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 35,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            70,
+            409
+          ],
+          [
+            45,
+            413
+          ],
+          [
+            52,
+            388
+          ]
+        ]
+      }
+    },
+    "rohan_2_07": {
+      "clip_sha256": "e1b007ba32fdba23c31da23372ef562238c049682806f288ad7edcd510054b3c",
+      "start": 191.756334,
+      "source_sha256": "e75a30baeb35afab750732f38c125590d8405671b926bf168ea8cf93242dc14e",
+      "guide": {
+        "hosel": [
+          407,
+          801
+        ],
+        "toe": [
+          431,
+          790
+        ],
+        "grip": [
+          235,
+          603
+        ],
+        "shoulder": [
+          251,
+          443
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 25,
+          "line": [
+            [
+              100,
+              464
+            ],
+            [
+              0,
+              343
+            ]
+          ]
+        },
+        "5": {
+          "frame": 61,
+          "line": [
+            [
+              212,
+              366
+            ],
+            [
+              313,
+              384
+            ]
+          ]
+        },
+        "3": {
+          "frame": 44,
+          "line": [
+            [
+              245,
+              566
+            ],
+            [
+              69,
+              388
+            ]
+          ]
+        }
+      },
+      "top_note": "At the change of direction, the club overlaps the grip and upper body in this view. Compare the clear shaft just before and just after this frame to see its route.",
+      "checkpoints": [
+        0,
+        25,
+        37,
+        44,
+        46,
+        61
+      ],
+      "impact_face_review": {
+        "frame": 46,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 37,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            102,
+            422
+          ],
+          [
+            77,
+            426
+          ],
+          [
+            84,
+            401
+          ]
+        ]
+      }
+    },
+    "rohan_2_08": {
+      "clip_sha256": "feaf939948e25d19ce34fa3afb71338833dfa5e36463433e36c123cee9c34626",
+      "start": 208.54615,
+      "source_sha256": "e75a30baeb35afab750732f38c125590d8405671b926bf168ea8cf93242dc14e",
+      "guide": {
+        "hosel": [
+          360,
+          796
+        ],
+        "toe": [
+          383,
+          782
+        ],
+        "grip": [
+          188,
+          602
+        ],
+        "shoulder": [
+          202,
+          443
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 27,
+          "line": [
+            [
+              78,
+              388
+            ],
+            [
+              63,
+              298
+            ]
+          ]
+        },
+        "5": {
+          "frame": 58,
+          "line": [
+            [
+              173,
+              364
+            ],
+            [
+              242,
+              421
+            ]
+          ]
+        },
+        "3": {
+          "frame": 43,
+          "line": [
+            [
+              240,
+              577
+            ],
+            [
+              112,
+              526
+            ]
+          ]
+        }
+      },
+      "top_note": "At the change of direction, the club overlaps the grip and upper body in this view. Compare the clear shaft just before and just after this frame to see its route.",
+      "checkpoints": [
+        0,
+        27,
+        35,
+        43,
+        45,
+        58
+      ],
+      "impact_face_review": {
+        "frame": 45,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 35,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            95,
+            420
+          ],
+          [
+            70,
+            424
+          ],
+          [
+            77,
+            399
+          ]
+        ]
+      }
+    },
+    "rohan_2_09": {
+      "clip_sha256": "5043807ecdc5ebc710d4f5f4ddf3ed836cb79ba315ddf667020e573f92f5b7fe",
+      "start": 226.363968,
+      "source_sha256": "e75a30baeb35afab750732f38c125590d8405671b926bf168ea8cf93242dc14e",
+      "guide": {
+        "hosel": [
+          370,
+          798
+        ],
+        "toe": [
+          393,
+          784
+        ],
+        "grip": [
+          195,
+          599
+        ],
+        "shoulder": [
+          213,
+          441
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 27,
+          "line": [
+            [
+              86,
+              384
+            ],
+            [
+              45,
+              276
+            ]
+          ]
+        },
+        "5": {
+          "frame": 60,
+          "line": [
+            [
+              163,
+              360
+            ],
+            [
+              239,
+              392
+            ]
+          ]
+        },
+        "3": {
+          "frame": 43,
+          "line": [
+            [
+              240,
+              577
+            ],
+            [
+              131,
+              521
+            ]
+          ]
+        }
+      },
+      "top_note": "At the change of direction, the club overlaps the grip and upper body in this view. Compare the clear shaft just before and just after this frame to see its route.",
+      "checkpoints": [
+        0,
+        27,
+        35,
+        43,
+        46,
+        60
+      ],
+      "impact_face_review": {
+        "frame": 46,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 35,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            100,
+            427
+          ],
+          [
+            75,
+            431
+          ],
+          [
+            82,
+            406
+          ]
+        ]
+      }
+    },
+    "rohan_2_10": {
+      "clip_sha256": "7d5870d860c55c38ef6efd77900de961bb51fdc645a80cc6e5f5738fe7acaef5",
+      "start": 249.704533,
+      "source_sha256": "e75a30baeb35afab750732f38c125590d8405671b926bf168ea8cf93242dc14e",
+      "guide": {
+        "hosel": [
+          366,
+          797
+        ],
+        "toe": [
+          388,
+          786
+        ],
+        "grip": [
+          196,
+          603
+        ],
+        "shoulder": [
+          211,
+          446
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 27,
+          "line": [
+            [
+              82,
+              388
+            ],
+            [
+              60,
+              287
+            ]
+          ]
+        },
+        "5": {
+          "frame": 60,
+          "line": [
+            [
+              194,
+              366
+            ],
+            [
+              313,
+              403
+            ]
+          ]
+        },
+        "3": {
+          "frame": 43,
+          "line": [
+            [
+              232,
+              569
+            ],
+            [
+              115,
+              505
+            ]
+          ]
+        }
+      },
+      "top_note": "At the change of direction, the club overlaps the grip and upper body in this view. Compare the clear shaft just before and just after this frame to see its route.",
+      "checkpoints": [
+        0,
+        27,
+        36,
+        43,
+        45,
+        60
+      ],
+      "impact_face_review": {
+        "frame": 45,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 36,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            98,
+            418
+          ],
+          [
+            73,
+            422
+          ],
+          [
+            80,
+            397
+          ]
+        ]
+      }
+    },
+    "lucas_1_01": {
+      "clip_sha256": "0e8c905b33b33b6de05f4cdb138cf352ace8f5fcddf4117b6efc46368e4d6fcd",
+      "start": 41.234076,
+      "source_sha256": "c376ba6115163b061f69b13565c38a668949a85af1f93caad9dbefdba0e64f31",
+      "guide": {
+        "hosel": [
+          339,
+          815
+        ],
+        "toe": [
+          359,
+          808
+        ],
+        "grip": [
+          204,
+          598
+        ],
+        "shoulder": [
+          192,
+          447
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 44,
+          "line": [
+            [
+              86,
+              437
+            ],
+            [
+              7,
+              328
+            ]
+          ]
+        },
+        "2": {
+          "frame": 50,
+          "line": [
+            [
+              101,
+              384
+            ],
+            [
+              130,
+              298
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              261,
+              437
+            ],
+            [
+              343,
+              515
+            ]
+          ]
+        },
+        "3": {
+          "frame": 56,
+          "line": [
+            [
+              187,
+              553
+            ],
+            [
+              40,
+              321
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        44,
+        50,
+        56,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 50,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            139,
+            451
+          ],
+          [
+            117,
+            454
+          ],
+          [
+            110,
+            431
+          ]
+        ]
+      }
+    },
+    "lucas_1_02": {
+      "clip_sha256": "4e34733c29b7e44f84a11fe7e27550a39e806f3f0534bfaf1cd155c17e33c8eb",
+      "start": 58.415904,
+      "source_sha256": "c376ba6115163b061f69b13565c38a668949a85af1f93caad9dbefdba0e64f31",
+      "guide": {
+        "hosel": [
+          349,
+          820
+        ],
+        "toe": [
+          373,
+          814
+        ],
+        "grip": [
+          207,
+          598
+        ],
+        "shoulder": [
+          200,
+          453
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 42,
+          "line": [
+            [
+              79,
+              473
+            ],
+            [
+              0,
+              399
+            ]
+          ]
+        },
+        "2": {
+          "frame": 50,
+          "line": [
+            [
+              108,
+              384
+            ],
+            [
+              138,
+              309
+            ]
+          ]
+        },
+        "5": {
+          "frame": 75,
+          "line": [
+            [
+              264,
+              433
+            ],
+            [
+              335,
+              500
+            ]
+          ]
+        },
+        "3": {
+          "frame": 58,
+          "line": [
+            [
+              253,
+              593
+            ],
+            [
+              288,
+              692
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        42,
+        50,
+        58,
+        60,
+        75
+      ],
+      "impact_face_review": {
+        "frame": 60,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 50,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            151,
+            450
+          ],
+          [
+            129,
+            453
+          ],
+          [
+            122,
+            430
+          ]
+        ]
+      }
+    },
+    "lucas_1_03": {
+      "clip_sha256": "65796c0f48b25ff22c22e22e902d2c973f99974437bcd29f051bc1ae9df067f4",
+      "start": 76.222551,
+      "source_sha256": "c376ba6115163b061f69b13565c38a668949a85af1f93caad9dbefdba0e64f31",
+      "guide": {
+        "hosel": [
+          341,
+          822
+        ],
+        "toe": [
+          364,
+          815
+        ],
+        "grip": [
+          203,
+          595
+        ],
+        "shoulder": [
+          199,
+          450
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 43,
+          "line": [
+            [
+              104,
+              440
+            ],
+            [
+              4,
+              317
+            ]
+          ]
+        },
+        "2": {
+          "frame": 49,
+          "line": [
+            [
+              108,
+              380
+            ],
+            [
+              127,
+              295
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              264,
+              418
+            ],
+            [
+              343,
+              466
+            ]
+          ]
+        },
+        "3": {
+          "frame": 56,
+          "line": [
+            [
+              187,
+              553
+            ],
+            [
+              35,
+              315
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        43,
+        49,
+        56,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 49,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            145,
+            449
+          ],
+          [
+            123,
+            452
+          ],
+          [
+            116,
+            429
+          ]
+        ]
+      }
+    },
+    "lucas_1_04": {
+      "clip_sha256": "f90ca28176092c530b4191f212360f5facdf5acae669b0d5eced55f7ffdfe3e1",
+      "start": 95.450092,
+      "source_sha256": "c376ba6115163b061f69b13565c38a668949a85af1f93caad9dbefdba0e64f31",
+      "guide": {
+        "hosel": [
+          352,
+          820
+        ],
+        "toe": [
+          375,
+          812
+        ],
+        "grip": [
+          213,
+          602
+        ],
+        "shoulder": [
+          211,
+          454
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 41,
+          "line": [
+            [
+              92,
+              473
+            ],
+            [
+              0,
+              371
+            ]
+          ]
+        },
+        "2": {
+          "frame": 49,
+          "line": [
+            [
+              112,
+              384
+            ],
+            [
+              142,
+              317
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              272,
+              429
+            ],
+            [
+              358,
+              489
+            ]
+          ]
+        },
+        "3": {
+          "frame": 56,
+          "line": [
+            [
+              197,
+              540
+            ],
+            [
+              45,
+              297
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        41,
+        49,
+        56,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 49,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            153,
+            447
+          ],
+          [
+            131,
+            450
+          ],
+          [
+            124,
+            427
+          ]
+        ]
+      }
+    },
+    "lucas_1_05": {
+      "clip_sha256": "60e5c80e411092ebd8a301ddfdc2b2c33582e0ecdcc76259490558f46723ccca",
+      "start": 113.831159,
+      "source_sha256": "c376ba6115163b061f69b13565c38a668949a85af1f93caad9dbefdba0e64f31",
+      "guide": {
+        "hosel": [
+          351,
+          820
+        ],
+        "toe": [
+          374,
+          813
+        ],
+        "grip": [
+          205,
+          589
+        ],
+        "shoulder": [
+          199,
+          446
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 44,
+          "line": [
+            [
+              108,
+              440
+            ],
+            [
+              11,
+              295
+            ]
+          ]
+        },
+        "2": {
+          "frame": 50,
+          "line": [
+            [
+              112,
+              384
+            ],
+            [
+              138,
+              306
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              261,
+              422
+            ],
+            [
+              346,
+              496
+            ]
+          ]
+        },
+        "3": {
+          "frame": 57,
+          "line": [
+            [
+              235,
+              588
+            ],
+            [
+              152,
+              548
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        44,
+        50,
+        57,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 50,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            155,
+            450
+          ],
+          [
+            133,
+            453
+          ],
+          [
+            126,
+            430
+          ]
+        ]
+      }
+    },
+    "lucas_1_06": {
+      "clip_sha256": "4c5808d4671c3561bcd8b8833946ce064ec2c5ed71df09c7661f487f7b3370b6",
+      "start": 133.572696,
+      "source_sha256": "c376ba6115163b061f69b13565c38a668949a85af1f93caad9dbefdba0e64f31",
+      "guide": {
+        "hosel": [
+          354,
+          826
+        ],
+        "toe": [
+          378,
+          820
+        ],
+        "grip": [
+          207,
+          593
+        ],
+        "shoulder": [
+          213,
+          451
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 42,
+          "line": [
+            [
+              108,
+              477
+            ],
+            [
+              0,
+              367
+            ]
+          ]
+        },
+        "2": {
+          "frame": 50,
+          "line": [
+            [
+              115,
+              380
+            ],
+            [
+              138,
+              298
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              268,
+              418
+            ],
+            [
+              361,
+              481
+            ]
+          ]
+        },
+        "3": {
+          "frame": 57,
+          "line": [
+            [
+              243,
+              588
+            ],
+            [
+              149,
+              542
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        42,
+        50,
+        57,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 50,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            161,
+            448
+          ],
+          [
+            139,
+            451
+          ],
+          [
+            132,
+            428
+          ]
+        ]
+      }
+    },
+    "lucas_1_07": {
+      "clip_sha256": "7cadd9ec15269c23c35c1974c455980c5511fdd065e13aa2ebc3131184382a2c",
+      "start": 150.029011,
+      "source_sha256": "c376ba6115163b061f69b13565c38a668949a85af1f93caad9dbefdba0e64f31",
+      "guide": {
+        "hosel": [
+          343,
+          824
+        ],
+        "toe": [
+          366,
+          817
+        ],
+        "grip": [
+          203,
+          599
+        ],
+        "shoulder": [
+          195,
+          454
+        ]
+      },
+      "marks": {
+        "2": {
+          "frame": 49,
+          "line": [
+            [
+              101,
+              380
+            ],
+            [
+              123,
+              295
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              272,
+              437
+            ],
+            [
+              350,
+              519
+            ]
+          ]
+        },
+        "1": {
+          "frame": 44,
+          "line": [
+            [
+              93,
+              464
+            ],
+            [
+              10,
+              304
+            ]
+          ]
+        },
+        "3": {
+          "frame": 57,
+          "line": [
+            [
+              219,
+              582
+            ],
+            [
+              131,
+              540
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        44,
+        49,
+        57,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 49,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            143,
+            448
+          ],
+          [
+            121,
+            451
+          ],
+          [
+            114,
+            428
+          ]
+        ]
+      }
+    },
+    "lucas_1_08": {
+      "clip_sha256": "d3994159ae4407469c53d5d7331234a69cd36a9b89252a96c190930166a64f86",
+      "start": 166.767522,
+      "source_sha256": "c376ba6115163b061f69b13565c38a668949a85af1f93caad9dbefdba0e64f31",
+      "guide": {
+        "hosel": [
+          339,
+          822
+        ],
+        "toe": [
+          361,
+          815
+        ],
+        "grip": [
+          198,
+          592
+        ],
+        "shoulder": [
+          187,
+          451
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 44,
+          "line": [
+            [
+              86,
+              425
+            ],
+            [
+              11,
+              302
+            ]
+          ]
+        },
+        "2": {
+          "frame": 50,
+          "line": [
+            [
+              104,
+              377
+            ],
+            [
+              149,
+              313
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              246,
+              437
+            ],
+            [
+              354,
+              526
+            ]
+          ]
+        },
+        "3": {
+          "frame": 57,
+          "line": [
+            [
+              211,
+              585
+            ],
+            [
+              128,
+              556
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        44,
+        50,
+        57,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 50,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            142,
+            447
+          ],
+          [
+            120,
+            450
+          ],
+          [
+            113,
+            427
+          ]
+        ]
+      }
+    },
+    "lucas_1_09": {
+      "clip_sha256": "78bd52333de37fffd452e5dad5421a1f7843466265205e5faeb30e9937762eb4",
+      "start": 185.450962,
+      "source_sha256": "c376ba6115163b061f69b13565c38a668949a85af1f93caad9dbefdba0e64f31",
+      "guide": {
+        "hosel": [
+          351,
+          820
+        ],
+        "toe": [
+          373,
+          813
+        ],
+        "grip": [
+          210,
+          595
+        ],
+        "shoulder": [
+          210,
+          453
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 43,
+          "line": [
+            [
+              112,
+              444
+            ],
+            [
+              11,
+              309
+            ]
+          ]
+        },
+        "2": {
+          "frame": 49,
+          "line": [
+            [
+              108,
+              377
+            ],
+            [
+              134,
+              295
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              268,
+              444
+            ],
+            [
+              343,
+              519
+            ]
+          ]
+        },
+        "3": {
+          "frame": 56,
+          "line": [
+            [
+              192,
+              550
+            ],
+            [
+              69,
+              307
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        43,
+        49,
+        56,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 49,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            154,
+            449
+          ],
+          [
+            132,
+            452
+          ],
+          [
+            125,
+            429
+          ]
+        ]
+      }
+    },
+    "lucas_1_10": {
+      "clip_sha256": "770bde82a47fa24780402f3a910ccb024f20b1086cf013b5948e876209e6bbc5",
+      "start": 204.084034,
+      "source_sha256": "c376ba6115163b061f69b13565c38a668949a85af1f93caad9dbefdba0e64f31",
+      "guide": {
+        "hosel": [
+          338,
+          825
+        ],
+        "toe": [
+          360,
+          817
+        ],
+        "grip": [
+          198,
+          598
+        ],
+        "shoulder": [
+          199,
+          457
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 45,
+          "line": [
+            [
+              86,
+              418
+            ],
+            [
+              11,
+              295
+            ]
+          ]
+        },
+        "2": {
+          "frame": 51,
+          "line": [
+            [
+              104,
+              377
+            ],
+            [
+              138,
+              302
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              257,
+              414
+            ],
+            [
+              358,
+              485
+            ]
+          ]
+        },
+        "3": {
+          "frame": 57,
+          "line": [
+            [
+              221,
+              585
+            ],
+            [
+              123,
+              556
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        45,
+        51,
+        57,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 51,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            142,
+            448
+          ],
+          [
+            120,
+            451
+          ],
+          [
+            113,
+            428
+          ]
+        ]
+      }
+    },
+    "lucas_1_11": {
+      "clip_sha256": "a5f48b8ddf1487a5eea3185999ae4159a976efc28a6b6bab4b2b3eeeffc5aae9",
+      "start": 223.120188,
+      "source_sha256": "c376ba6115163b061f69b13565c38a668949a85af1f93caad9dbefdba0e64f31",
+      "guide": {
+        "hosel": [
+          337,
+          821
+        ],
+        "toe": [
+          360,
+          815
+        ],
+        "grip": [
+          198,
+          595
+        ],
+        "shoulder": [
+          195,
+          457
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 43,
+          "line": [
+            [
+              89,
+              418
+            ],
+            [
+              11,
+              298
+            ]
+          ]
+        },
+        "2": {
+          "frame": 49,
+          "line": [
+            [
+              104,
+              377
+            ],
+            [
+              134,
+              302
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              264,
+              433
+            ],
+            [
+              343,
+              515
+            ]
+          ]
+        },
+        "3": {
+          "frame": 57,
+          "line": [
+            [
+              216,
+              582
+            ],
+            [
+              131,
+              529
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        43,
+        49,
+        57,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 49,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            142,
+            450
+          ],
+          [
+            120,
+            453
+          ],
+          [
+            113,
+            430
+          ]
+        ]
+      }
+    },
+    "lucas_1_12": {
+      "clip_sha256": "bbd52d8049b681a470534ce771f2bf0e059b1498ed1095d72d67ec46073a8803",
+      "start": 247.588012,
+      "source_sha256": "c376ba6115163b061f69b13565c38a668949a85af1f93caad9dbefdba0e64f31",
+      "guide": {
+        "hosel": [
+          340,
+          824
+        ],
+        "toe": [
+          364,
+          817
+        ],
+        "grip": [
+          198,
+          596
+        ],
+        "shoulder": [
+          191,
+          455
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 44,
+          "line": [
+            [
+              93,
+              422
+            ],
+            [
+              11,
+              295
+            ]
+          ]
+        },
+        "2": {
+          "frame": 50,
+          "line": [
+            [
+              101,
+              377
+            ],
+            [
+              134,
+              302
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              261,
+              429
+            ],
+            [
+              350,
+              519
+            ]
+          ]
+        },
+        "3": {
+          "frame": 57,
+          "line": [
+            [
+              211,
+              585
+            ],
+            [
+              128,
+              513
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        44,
+        50,
+        57,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 50,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            144,
+            451
+          ],
+          [
+            122,
+            454
+          ],
+          [
+            115,
+            431
+          ]
+        ]
+      }
+    },
+    "andrew_1_01": {
+      "clip_sha256": "92cab09e2911ae9d480013c0b0be23362fc673a757fe2f98021ea2b2f1d1422f",
+      "start": 17.85893,
+      "source_sha256": "db176ceaaa9f2ca65d95baa867446128e052f722f1bffb59d3813ad3cc5d465b",
+      "guide": {
+        "hosel": [
+          361,
+          785
+        ],
+        "toe": [
+          384,
+          779
+        ],
+        "grip": [
+          216,
+          560
+        ],
+        "shoulder": [
+          207,
+          426
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 41,
+          "line": [
+            [
+              164,
+              377
+            ],
+            [
+              104,
+              246
+            ]
+          ]
+        },
+        "2": {
+          "frame": 50,
+          "line": [
+            [
+              171,
+              324
+            ],
+            [
+              194,
+              261
+            ]
+          ]
+        },
+        "5": {
+          "frame": 75,
+          "line": [
+            [
+              238,
+              308
+            ],
+            [
+              348,
+              240
+            ]
+          ]
+        },
+        "3": {
+          "frame": 58,
+          "line": [
+            [
+              235,
+              516
+            ],
+            [
+              117,
+              414
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        41,
+        50,
+        58,
+        60,
+        75
+      ],
+      "impact_face_review": {
+        "frame": 60,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 50,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            154,
+            421
+          ],
+          [
+            135,
+            410
+          ],
+          [
+            142,
+            387
+          ]
+        ]
+      }
+    },
+    "andrew_1_02": {
+      "clip_sha256": "e4d56d8bb4dfc6fa9417b46f7938a64a2abe596d1087a1d2de050b3c564402a5",
+      "start": 39.637026,
+      "source_sha256": "db176ceaaa9f2ca65d95baa867446128e052f722f1bffb59d3813ad3cc5d465b",
+      "guide": {
+        "hosel": [
+          364,
+          783
+        ],
+        "toe": [
+          389,
+          775
+        ],
+        "grip": [
+          220,
+          562
+        ],
+        "shoulder": [
+          223,
+          423
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 40,
+          "line": [
+            [
+              175,
+              433
+            ],
+            [
+              62,
+              197
+            ]
+          ]
+        },
+        "2": {
+          "frame": 49,
+          "line": [
+            [
+              169,
+              297
+            ],
+            [
+              178,
+              222
+            ]
+          ]
+        },
+        "5": {
+          "frame": 77,
+          "line": [
+            [
+              189,
+              322
+            ],
+            [
+              211,
+              260
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        40,
+        49,
+        58,
+        60,
+        77
+      ],
+      "impact_face_review": {
+        "frame": 60,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 49,
+        "arm": "anatomical_right",
+        "status": "obscured"
+      }
+    },
+    "andrew_1_03": {
+      "clip_sha256": "0c4eb2e6473f0530a2fb975fda3996e9eb39b13a2c6eac8fb07164ff62f6ce7b",
+      "start": 63.954486,
+      "source_sha256": "db176ceaaa9f2ca65d95baa867446128e052f722f1bffb59d3813ad3cc5d465b",
+      "guide": {
+        "hosel": [
+          353,
+          780
+        ],
+        "toe": [
+          377,
+          774
+        ],
+        "grip": [
+          214,
+          556
+        ],
+        "shoulder": [
+          210,
+          425
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 42,
+          "line": [
+            [
+              175,
+              377
+            ],
+            [
+              93,
+              190
+            ]
+          ]
+        },
+        "2": {
+          "frame": 50,
+          "line": [
+            [
+              167,
+              294
+            ],
+            [
+              167,
+              222
+            ]
+          ]
+        },
+        "5": {
+          "frame": 76,
+          "line": [
+            [
+              218,
+              330
+            ],
+            [
+              317,
+              278
+            ]
+          ]
+        },
+        "3": {
+          "frame": 59,
+          "line": [
+            [
+              277,
+              607
+            ],
+            [
+              320,
+              692
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        42,
+        50,
+        59,
+        61,
+        76
+      ],
+      "impact_face_review": {
+        "frame": 61,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 50,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            158,
+            418
+          ],
+          [
+            139,
+            407
+          ],
+          [
+            146,
+            384
+          ]
+        ]
+      }
+    },
+    "andrew_1_04": {
+      "clip_sha256": "25bb92ad74f8861f5048944ebcae5678af13629d646a066eceeb6bb51d6ee2b8",
+      "start": 82.37634,
+      "source_sha256": "db176ceaaa9f2ca65d95baa867446128e052f722f1bffb59d3813ad3cc5d465b",
+      "guide": {
+        "hosel": [
+          367,
+          784
+        ],
+        "toe": [
+          390,
+          781
+        ],
+        "grip": [
+          235,
+          566
+        ],
+        "shoulder": [
+          217,
+          422
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 38,
+          "line": [
+            [
+              167,
+              403
+            ],
+            [
+              55,
+              197
+            ]
+          ]
+        },
+        "2": {
+          "frame": 46,
+          "line": [
+            [
+              178,
+              288
+            ],
+            [
+              178,
+              227
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              214,
+              329
+            ],
+            [
+              316,
+              267
+            ]
+          ]
+        },
+        "3": {
+          "frame": 56,
+          "line": [
+            [
+              248,
+              505
+            ],
+            [
+              133,
+              313
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        38,
+        46,
+        56,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 46,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            162,
+            427
+          ],
+          [
+            143,
+            416
+          ],
+          [
+            150,
+            393
+          ]
+        ]
+      }
+    },
+    "andrew_1_05": {
+      "clip_sha256": "fe0dec17f7455c54c68e98202a949da2ddfca64705627becbbd5bff845d01cec",
+      "start": 97.744613,
+      "source_sha256": "db176ceaaa9f2ca65d95baa867446128e052f722f1bffb59d3813ad3cc5d465b",
+      "guide": {
+        "hosel": [
+          357,
+          784
+        ],
+        "toe": [
+          379,
+          777
+        ],
+        "grip": [
+          222,
+          563
+        ],
+        "shoulder": [
+          215,
+          422
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 39,
+          "line": [
+            [
+              152,
+              400
+            ],
+            [
+              36,
+              194
+            ]
+          ]
+        },
+        "2": {
+          "frame": 47,
+          "line": [
+            [
+              161,
+              281
+            ],
+            [
+              161,
+              217
+            ]
+          ]
+        },
+        "5": {
+          "frame": 75,
+          "line": [
+            [
+              200,
+              311
+            ],
+            [
+              258,
+              236
+            ]
+          ]
+        },
+        "3": {
+          "frame": 58,
+          "line": [
+            [
+              264,
+              572
+            ],
+            [
+              285,
+              673
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        39,
+        47,
+        58,
+        60,
+        75
+      ],
+      "impact_face_review": {
+        "frame": 60,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 47,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            149,
+            422
+          ],
+          [
+            130,
+            411
+          ],
+          [
+            137,
+            388
+          ]
+        ]
+      }
+    },
+    "andrew_1_06": {
+      "clip_sha256": "0ef7d2d49168f2e178976500c2b81e3a48cceecc31af4a6dfd73673188633e2a",
+      "start": 124.258471,
+      "source_sha256": "db176ceaaa9f2ca65d95baa867446128e052f722f1bffb59d3813ad3cc5d465b",
+      "guide": {
+        "hosel": [
+          365,
+          783
+        ],
+        "toe": [
+          389,
+          780
+        ],
+        "grip": [
+          242,
+          559
+        ],
+        "shoulder": [
+          227,
+          419
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 38,
+          "line": [
+            [
+              186,
+              430
+            ],
+            [
+              100,
+              278
+            ]
+          ]
+        },
+        "2": {
+          "frame": 47,
+          "line": [
+            [
+              175,
+              321
+            ],
+            [
+              179,
+              253
+            ]
+          ]
+        },
+        "5": {
+          "frame": 75,
+          "line": [
+            [
+              202,
+              335
+            ],
+            [
+              255,
+              285
+            ]
+          ]
+        },
+        "3": {
+          "frame": 57,
+          "line": [
+            [
+              240,
+              484
+            ],
+            [
+              115,
+              289
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        38,
+        47,
+        57,
+        60,
+        75
+      ],
+      "impact_face_review": {
+        "frame": 60,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 47,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            172,
+            404
+          ],
+          [
+            153,
+            393
+          ],
+          [
+            160,
+            370
+          ]
+        ]
+      }
+    },
+    "andrew_1_07": {
+      "clip_sha256": "db748c4dcbacf29e10346d88b06e2e24264c28415289d6c311258808eef97f5c",
+      "start": 144.483903,
+      "source_sha256": "db176ceaaa9f2ca65d95baa867446128e052f722f1bffb59d3813ad3cc5d465b",
+      "guide": {
+        "hosel": [
+          359,
+          789
+        ],
+        "toe": [
+          383,
+          781
+        ],
+        "grip": [
+          224,
+          568
+        ],
+        "shoulder": [
+          200,
+          426
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 36,
+          "line": [
+            [
+              150,
+              432
+            ],
+            [
+              78,
+              338
+            ]
+          ]
+        },
+        "2": {
+          "frame": 46,
+          "line": [
+            [
+              168,
+              313
+            ],
+            [
+              194,
+              227
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              216,
+              331
+            ],
+            [
+              308,
+              279
+            ]
+          ]
+        },
+        "3": {
+          "frame": 56,
+          "line": [
+            [
+              211,
+              438
+            ],
+            [
+              61,
+              283
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        36,
+        46,
+        56,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 46,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            145,
+            402
+          ],
+          [
+            126,
+            391
+          ],
+          [
+            133,
+            368
+          ]
+        ]
+      }
+    },
+    "andrew_1_08": {
+      "clip_sha256": "df28578de53e32bad2002a7ac517408395121eefe76b0e53ba7cfda4536b4004",
+      "start": 168.055005,
+      "source_sha256": "db176ceaaa9f2ca65d95baa867446128e052f722f1bffb59d3813ad3cc5d465b",
+      "guide": {
+        "hosel": [
+          358,
+          786
+        ],
+        "toe": [
+          379,
+          781
+        ],
+        "grip": [
+          235,
+          584
+        ],
+        "shoulder": [
+          209,
+          429
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 36,
+          "line": [
+            [
+              162,
+              439
+            ],
+            [
+              63,
+              301
+            ]
+          ]
+        },
+        "2": {
+          "frame": 45,
+          "line": [
+            [
+              167,
+              281
+            ],
+            [
+              171,
+              213
+            ]
+          ]
+        },
+        "5": {
+          "frame": 77,
+          "line": [
+            [
+              202,
+              334
+            ],
+            [
+              275,
+              294
+            ]
+          ]
+        },
+        "3": {
+          "frame": 57,
+          "line": [
+            [
+              237,
+              502
+            ],
+            [
+              91,
+              315
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        36,
+        45,
+        57,
+        60,
+        77
+      ],
+      "impact_face_review": {
+        "frame": 60,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 45,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            154,
+            410
+          ],
+          [
+            135,
+            399
+          ],
+          [
+            142,
+            376
+          ]
+        ]
+      }
+    },
+    "andrew_1_09": {
+      "clip_sha256": "05061c0cae9e206efa27cee14a7dcee13380e9f6c0d7bab5458f4f9ef888acf6",
+      "start": 192.684423,
+      "source_sha256": "db176ceaaa9f2ca65d95baa867446128e052f722f1bffb59d3813ad3cc5d465b",
+      "guide": {
+        "hosel": [
+          366,
+          790
+        ],
+        "toe": [
+          390,
+          782
+        ],
+        "grip": [
+          235,
+          569
+        ],
+        "shoulder": [
+          208,
+          423
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 38,
+          "line": [
+            [
+              203,
+              499
+            ],
+            [
+              200,
+              543
+            ]
+          ]
+        },
+        "2": {
+          "frame": 46,
+          "line": [
+            [
+              164,
+              281
+            ],
+            [
+              164,
+              209
+            ]
+          ]
+        },
+        "5": {
+          "frame": 75,
+          "line": [
+            [
+              193,
+              312
+            ],
+            [
+              222,
+              251
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        38,
+        46,
+        58,
+        60,
+        75
+      ],
+      "impact_face_review": {
+        "frame": 60,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 46,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            157,
+            408
+          ],
+          [
+            138,
+            397
+          ],
+          [
+            145,
+            374
+          ]
+        ]
+      }
+    },
+    "andrew_1_10": {
+      "clip_sha256": "b5a1935eded153723cc0a5f8cb74364dbd6e223ddaf6c6ca04020ed5afc37b3f",
+      "start": 216.53788,
+      "source_sha256": "db176ceaaa9f2ca65d95baa867446128e052f722f1bffb59d3813ad3cc5d465b",
+      "guide": {
+        "hosel": [
+          360,
+          789
+        ],
+        "toe": [
+          385,
+          783
+        ],
+        "grip": [
+          245,
+          576
+        ],
+        "shoulder": [
+          215,
+          424
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 41,
+          "line": [
+            [
+              171,
+              373
+            ],
+            [
+              104,
+              186
+            ]
+          ]
+        },
+        "2": {
+          "frame": 49,
+          "line": [
+            [
+              175,
+              309
+            ],
+            [
+              223,
+              250
+            ]
+          ]
+        },
+        "5": {
+          "frame": 74,
+          "line": [
+            [
+              247,
+              325
+            ],
+            [
+              354,
+              290
+            ]
+          ]
+        },
+        "3": {
+          "frame": 56,
+          "line": [
+            [
+              251,
+              492
+            ],
+            [
+              115,
+              281
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        41,
+        49,
+        56,
+        59,
+        74
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 49,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            166,
+            406
+          ],
+          [
+            147,
+            395
+          ],
+          [
+            154,
+            372
+          ]
+        ]
+      }
+    },
+    "andrew_1_11": {
+      "clip_sha256": "e959cd0fa01c4adaa73601fff0c753e0671afe35253fa56b3a720e1ba8ebf8a2",
+      "start": 239.877314,
+      "source_sha256": "db176ceaaa9f2ca65d95baa867446128e052f722f1bffb59d3813ad3cc5d465b",
+      "guide": {
+        "hosel": [
+          370,
+          787
+        ],
+        "toe": [
+          395,
+          779
+        ],
+        "grip": [
+          241,
+          569
+        ],
+        "shoulder": [
+          222,
+          427
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 38,
+          "line": [
+            [
+              175,
+              392
+            ],
+            [
+              74,
+              209
+            ]
+          ]
+        },
+        "2": {
+          "frame": 45,
+          "line": [
+            [
+              182,
+              281
+            ],
+            [
+              191,
+              213
+            ]
+          ]
+        },
+        "5": {
+          "frame": 75,
+          "line": [
+            [
+              183,
+              327
+            ],
+            [
+              214,
+              245
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        38,
+        45,
+        57,
+        59,
+        75
+      ],
+      "impact_face_review": {
+        "frame": 59,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 45,
+        "arm": "anatomical_right",
+        "status": "visually_located",
+        "path": [
+          [
+            169,
+            403
+          ],
+          [
+            150,
+            392
+          ],
+          [
+            157,
+            369
+          ]
+        ]
+      }
+    },
+    "eduardo_1_01": {
+      "clip_sha256": "da0af4d49c97a7b48ad7cc4592a36537828b01c4160e361fbb473a6bf8e247be",
+      "start": 21.818282,
+      "source_sha256": "5753d1b07fa98198819f693673880a169bcb55ddd6dceae6be6bdbb070675a2b",
+      "guide": {
+        "hosel": [
+          339,
+          810
+        ],
+        "toe": [
+          361,
+          800
+        ],
+        "grip": [
+          188,
+          602
+        ],
+        "shoulder": [
+          184,
+          454
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 49,
+          "line": [
+            [
+              86,
+              388
+            ],
+            [
+              7,
+              257
+            ]
+          ]
+        },
+        "2": {
+          "frame": 58,
+          "line": [
+            [
+              104,
+              373
+            ],
+            [
+              101,
+              298
+            ]
+          ]
+        },
+        "5": {
+          "frame": 79,
+          "line": [
+            [
+              216,
+              474
+            ],
+            [
+              290,
+              567
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        49,
+        58,
+        62,
+        64,
+        79
+      ],
+      "impact_face_review": {
+        "frame": 64,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 58,
+        "arm": "anatomical_right",
+        "status": "obscured"
+      }
+    },
+    "eduardo_1_02": {
+      "clip_sha256": "2dccc45353a18f626bfaac707db9dc5d126bc12bc35543aa88a230863890b0ea",
+      "start": 40.581845,
+      "source_sha256": "5753d1b07fa98198819f693673880a169bcb55ddd6dceae6be6bdbb070675a2b",
+      "guide": {
+        "hosel": [
+          323,
+          809
+        ],
+        "toe": [
+          345,
+          799
+        ],
+        "grip": [
+          170,
+          596
+        ],
+        "shoulder": [
+          172,
+          446
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 50,
+          "line": [
+            [
+              78,
+              399
+            ],
+            [
+              11,
+              309
+            ]
+          ]
+        },
+        "2": {
+          "frame": 59,
+          "line": [
+            [
+              97,
+              373
+            ],
+            [
+              86,
+              291
+            ]
+          ]
+        },
+        "5": {
+          "frame": 80,
+          "line": [
+            [
+              209,
+              463
+            ],
+            [
+              283,
+              564
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        50,
+        59,
+        63,
+        65,
+        80
+      ],
+      "impact_face_review": {
+        "frame": 65,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 59,
+        "arm": "anatomical_right",
+        "status": "obscured"
+      }
+    },
+    "eduardo_1_03": {
+      "clip_sha256": "d8a7d6df9c5e71cb9ed678b31f551ab364f27e1304c8fb4f847c5ceaac41555a",
+      "start": 55.304734,
+      "source_sha256": "5753d1b07fa98198819f693673880a169bcb55ddd6dceae6be6bdbb070675a2b",
+      "guide": {
+        "hosel": [
+          331,
+          811
+        ],
+        "toe": [
+          355,
+          802
+        ],
+        "grip": [
+          182,
+          600
+        ],
+        "shoulder": [
+          183,
+          457
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 50,
+          "line": [
+            [
+              67,
+              392
+            ],
+            [
+              11,
+              321
+            ]
+          ]
+        },
+        "2": {
+          "frame": 59,
+          "line": [
+            [
+              104,
+              373
+            ],
+            [
+              89,
+              291
+            ]
+          ]
+        },
+        "5": {
+          "frame": 80,
+          "line": [
+            [
+              212,
+              463
+            ],
+            [
+              302,
+              564
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        50,
+        59,
+        63,
+        65,
+        80
+      ],
+      "impact_face_review": {
+        "frame": 65,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 59,
+        "arm": "anatomical_right",
+        "status": "obscured"
+      }
+    },
+    "eduardo_1_04": {
+      "clip_sha256": "c92d0169fbdae646dd5d04d6dc69d477645281c7c935d6cbd52e3b05d58b65b6",
+      "start": 71.39831,
+      "source_sha256": "5753d1b07fa98198819f693673880a169bcb55ddd6dceae6be6bdbb070675a2b",
+      "guide": {
+        "hosel": [
+          330,
+          813
+        ],
+        "toe": [
+          354,
+          804
+        ],
+        "grip": [
+          195,
+          603
+        ],
+        "shoulder": [
+          179,
+          452
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 50,
+          "line": [
+            [
+              71,
+              395
+            ],
+            [
+              15,
+              324
+            ]
+          ]
+        },
+        "2": {
+          "frame": 59,
+          "line": [
+            [
+              93,
+              366
+            ],
+            [
+              89,
+              280
+            ]
+          ]
+        },
+        "5": {
+          "frame": 79,
+          "line": [
+            [
+              199,
+              447
+            ],
+            [
+              263,
+              524
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        50,
+        59,
+        63,
+        65,
+        79
+      ],
+      "impact_face_review": {
+        "frame": 65,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 59,
+        "arm": "anatomical_right",
+        "status": "obscured"
+      }
+    },
+    "eduardo_1_05": {
+      "clip_sha256": "a16f415886675aa7437fe56ac4e65633d7304842b70b94210c749ab670c59698",
+      "start": 86.595095,
+      "source_sha256": "5753d1b07fa98198819f693673880a169bcb55ddd6dceae6be6bdbb070675a2b",
+      "guide": {
+        "hosel": [
+          325,
+          815
+        ],
+        "toe": [
+          351,
+          806
+        ],
+        "grip": [
+          179,
+          600
+        ],
+        "shoulder": [
+          174,
+          453
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 47,
+          "line": [
+            [
+              139,
+              512
+            ],
+            [
+              142,
+              564
+            ]
+          ]
+        },
+        "2": {
+          "frame": 57,
+          "line": [
+            [
+              101,
+              384
+            ],
+            [
+              108,
+              321
+            ]
+          ]
+        },
+        "5": {
+          "frame": 80,
+          "line": [
+            [
+              205,
+              470
+            ],
+            [
+              305,
+              564
+            ]
+          ]
+        },
+        "3": {
+          "frame": 62,
+          "line": [
+            [
+              115,
+              470
+            ],
+            [
+              13,
+              291
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        47,
+        57,
+        62,
+        65,
+        80
+      ],
+      "impact_face_review": {
+        "frame": 65,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 57,
+        "arm": "anatomical_right",
+        "status": "obscured"
+      }
+    },
+    "eduardo_1_06": {
+      "clip_sha256": "5907fc3ba77c9ba6729fbcc71f1123e761ca3fcda52ad02a6736e927b6633bb3",
+      "start": 101.08649,
+      "source_sha256": "5753d1b07fa98198819f693673880a169bcb55ddd6dceae6be6bdbb070675a2b",
+      "guide": {
+        "hosel": [
+          400,
+          830
+        ],
+        "toe": [
+          421,
+          818
+        ],
+        "grip": [
+          262,
+          622
+        ],
+        "shoulder": [
+          244,
+          466
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 47,
+          "line": [
+            [
+              149,
+              470
+            ],
+            [
+              30,
+              403
+            ]
+          ]
+        },
+        "2": {
+          "frame": 53,
+          "line": [
+            [
+              156,
+              392
+            ],
+            [
+              123,
+              309
+            ]
+          ]
+        },
+        "5": {
+          "frame": 81,
+          "line": [
+            [
+              279,
+              481
+            ],
+            [
+              358,
+              552
+            ]
+          ]
+        },
+        "3": {
+          "frame": 63,
+          "line": [
+            [
+              203,
+              486
+            ],
+            [
+              72,
+              310
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        47,
+        53,
+        63,
+        66,
+        81
+      ],
+      "impact_face_review": {
+        "frame": 66,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 53,
+        "arm": "anatomical_right",
+        "status": "obscured"
+      }
+    },
+    "eduardo_1_07": {
+      "clip_sha256": "387b1ab91d51c9864163aba26bb84fa1e3235779918f38a882514976ebbbb43d",
+      "start": 124.819015,
+      "source_sha256": "5753d1b07fa98198819f693673880a169bcb55ddd6dceae6be6bdbb070675a2b",
+      "guide": {
+        "hosel": [
+          393,
+          827
+        ],
+        "toe": [
+          417,
+          817
+        ],
+        "grip": [
+          243,
+          600
+        ],
+        "shoulder": [
+          241,
+          465
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 45,
+          "line": [
+            [
+              145,
+              466
+            ],
+            [
+              19,
+              392
+            ]
+          ]
+        },
+        "2": {
+          "frame": 51,
+          "line": [
+            [
+              145,
+              388
+            ],
+            [
+              127,
+              317
+            ]
+          ]
+        },
+        "5": {
+          "frame": 81,
+          "line": [
+            [
+              264,
+              442
+            ],
+            [
+              381,
+              549
+            ]
+          ]
+        },
+        "3": {
+          "frame": 61,
+          "line": [
+            [
+              187,
+              478
+            ],
+            [
+              77,
+              326
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        45,
+        51,
+        61,
+        64,
+        81
+      ],
+      "impact_face_review": {
+        "frame": 64,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 51,
+        "arm": "anatomical_right",
+        "status": "obscured"
+      }
+    },
+    "eduardo_1_08": {
+      "clip_sha256": "0a31b12c1722cf135f6dddaee77bce5f11d761d37cab275da76085dbcc2f81d4",
+      "start": 140.16718,
+      "source_sha256": "5753d1b07fa98198819f693673880a169bcb55ddd6dceae6be6bdbb070675a2b",
+      "guide": {
+        "hosel": [
+          384,
+          828
+        ],
+        "toe": [
+          407,
+          820
+        ],
+        "grip": [
+          232,
+          611
+        ],
+        "shoulder": [
+          230,
+          468
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 50,
+          "line": [
+            [
+              127,
+              407
+            ],
+            [
+              11,
+              268
+            ]
+          ]
+        },
+        "2": {
+          "frame": 59,
+          "line": [
+            [
+              149,
+              384
+            ],
+            [
+              138,
+              306
+            ]
+          ]
+        },
+        "5": {
+          "frame": 80,
+          "line": [
+            [
+              246,
+              439
+            ],
+            [
+              376,
+              541
+            ]
+          ]
+        },
+        "3": {
+          "frame": 64,
+          "line": [
+            [
+              256,
+              590
+            ],
+            [
+              285,
+              692
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        50,
+        59,
+        64,
+        66,
+        80
+      ],
+      "impact_face_review": {
+        "frame": 66,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 59,
+        "arm": "anatomical_right",
+        "status": "obscured"
+      }
+    },
+    "eduardo_1_09": {
+      "clip_sha256": "774f175386a970ad2be533870af200eb3167b27d7853e7d1d4e495a63dc1b429",
+      "start": 156.089865,
+      "source_sha256": "5753d1b07fa98198819f693673880a169bcb55ddd6dceae6be6bdbb070675a2b",
+      "guide": {
+        "hosel": [
+          393,
+          821
+        ],
+        "toe": [
+          416,
+          811
+        ],
+        "grip": [
+          248,
+          610
+        ],
+        "shoulder": [
+          239,
+          462
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 49,
+          "line": [
+            [
+              130,
+              407
+            ],
+            [
+              11,
+              272
+            ]
+          ]
+        },
+        "2": {
+          "frame": 58,
+          "line": [
+            [
+              164,
+              380
+            ],
+            [
+              168,
+              321
+            ]
+          ]
+        },
+        "5": {
+          "frame": 80,
+          "line": [
+            [
+              265,
+              453
+            ],
+            [
+              345,
+              541
+            ]
+          ]
+        },
+        "3": {
+          "frame": 62,
+          "line": [
+            [
+              187,
+              470
+            ],
+            [
+              64,
+              302
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        49,
+        58,
+        62,
+        65,
+        80
+      ],
+      "impact_face_review": {
+        "frame": 65,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 58,
+        "arm": "anatomical_right",
+        "status": "obscured"
+      }
+    },
+    "eduardo_1_10": {
+      "clip_sha256": "fff29a421919e2288415729423a0ef73e940ecffc129f1bac7597a46a59802bb",
+      "start": 171.841314,
+      "source_sha256": "5753d1b07fa98198819f693673880a169bcb55ddd6dceae6be6bdbb070675a2b",
+      "guide": {
+        "hosel": [
+          396,
+          823
+        ],
+        "toe": [
+          420,
+          813
+        ],
+        "grip": [
+          264,
+          613
+        ],
+        "shoulder": [
+          239,
+          461
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 49,
+          "line": [
+            [
+              142,
+              407
+            ],
+            [
+              60,
+              283
+            ]
+          ]
+        },
+        "2": {
+          "frame": 58,
+          "line": [
+            [
+              168,
+              373
+            ],
+            [
+              164,
+              295
+            ]
+          ]
+        },
+        "5": {
+          "frame": 79,
+          "line": [
+            [
+              263,
+              455
+            ],
+            [
+              324,
+              533
+            ]
+          ]
+        },
+        "3": {
+          "frame": 61,
+          "line": [
+            [
+              192,
+              470
+            ],
+            [
+              75,
+              321
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        49,
+        58,
+        61,
+        64,
+        79
+      ],
+      "impact_face_review": {
+        "frame": 64,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 58,
+        "arm": "anatomical_right",
+        "status": "obscured"
+      }
+    },
+    "eduardo_1_11": {
+      "clip_sha256": "43bbc69bb48f88b33bc4a0b7c2dbcb54660b3364bdd49a4d0d893bb6a089accf",
+      "start": 187.169594,
+      "source_sha256": "5753d1b07fa98198819f693673880a169bcb55ddd6dceae6be6bdbb070675a2b",
+      "guide": {
+        "hosel": [
+          390,
+          825
+        ],
+        "toe": [
+          412,
+          816
+        ],
+        "grip": [
+          246,
+          611
+        ],
+        "shoulder": [
+          234,
+          459
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 47,
+          "line": [
+            [
+              145,
+              466
+            ],
+            [
+              7,
+              380
+            ]
+          ]
+        },
+        "2": {
+          "frame": 53,
+          "line": [
+            [
+              149,
+              377
+            ],
+            [
+              115,
+              309
+            ]
+          ]
+        },
+        "5": {
+          "frame": 82,
+          "line": [
+            [
+              245,
+              429
+            ],
+            [
+              317,
+              483
+            ]
+          ]
+        },
+        "3": {
+          "frame": 63,
+          "line": [
+            [
+              189,
+              478
+            ],
+            [
+              75,
+              326
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        47,
+        53,
+        63,
+        66,
+        82
+      ],
+      "impact_face_review": {
+        "frame": 66,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 53,
+        "arm": "anatomical_right",
+        "status": "obscured"
+      }
+    },
+    "eduardo_1_12": {
+      "clip_sha256": "e13ec5040006f5a9b1bbe49556e9ec58441dbcac3aa067a0015efa8436379493",
+      "start": 236.853457,
+      "source_sha256": "5753d1b07fa98198819f693673880a169bcb55ddd6dceae6be6bdbb070675a2b",
+      "guide": {
+        "hosel": [
+          377,
+          824
+        ],
+        "toe": [
+          402,
+          814
+        ],
+        "grip": [
+          241,
+          620
+        ],
+        "shoulder": [
+          233,
+          471
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 49,
+          "line": [
+            [
+              127,
+              395
+            ],
+            [
+              37,
+              276
+            ]
+          ]
+        },
+        "2": {
+          "frame": 58,
+          "line": [
+            [
+              156,
+              377
+            ],
+            [
+              127,
+              291
+            ]
+          ]
+        },
+        "5": {
+          "frame": 82,
+          "line": [
+            [
+              258,
+              438
+            ],
+            [
+              376,
+              546
+            ]
+          ]
+        },
+        "3": {
+          "frame": 63,
+          "line": [
+            [
+              264,
+              607
+            ],
+            [
+              291,
+              695
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        49,
+        58,
+        63,
+        65,
+        82
+      ],
+      "impact_face_review": {
+        "frame": 65,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 58,
+        "arm": "anatomical_right",
+        "status": "obscured"
+      }
+    },
+    "eduardo_1_13": {
+      "clip_sha256": "834c33fd3ec91bf8b8b98fc5bd9679e331c4e7fb56db7fba29e1d290dc8d0602",
+      "start": 251.526993,
+      "source_sha256": "5753d1b07fa98198819f693673880a169bcb55ddd6dceae6be6bdbb070675a2b",
+      "guide": {
+        "hosel": [
+          380,
+          825
+        ],
+        "toe": [
+          405,
+          817
+        ],
+        "grip": [
+          240,
+          609
+        ],
+        "shoulder": [
+          228,
+          463
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 49,
+          "line": [
+            [
+              123,
+              399
+            ],
+            [
+              26,
+              287
+            ]
+          ]
+        },
+        "2": {
+          "frame": 58,
+          "line": [
+            [
+              156,
+              377
+            ],
+            [
+              142,
+              302
+            ]
+          ]
+        },
+        "5": {
+          "frame": 79,
+          "line": [
+            [
+              233,
+              428
+            ],
+            [
+              274,
+              465
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        49,
+        58,
+        62,
+        64,
+        79
+      ],
+      "impact_face_review": {
+        "frame": 64,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 58,
+        "arm": "anatomical_right",
+        "status": "obscured"
+      }
+    },
+    "eduardo_1_14": {
+      "clip_sha256": "4e8366464d84473f26df659dfffa15409d8d396beb90226b6243d0a72c1e2678",
+      "start": 266.009123,
+      "source_sha256": "5753d1b07fa98198819f693673880a169bcb55ddd6dceae6be6bdbb070675a2b",
+      "guide": {
+        "hosel": [
+          394,
+          826
+        ],
+        "toe": [
+          416,
+          819
+        ],
+        "grip": [
+          250,
+          614
+        ],
+        "shoulder": [
+          236,
+          460
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 52,
+          "line": [
+            [
+              129,
+              364
+            ],
+            [
+              97,
+              298
+            ]
+          ]
+        },
+        "2": {
+          "frame": 59,
+          "line": [
+            [
+              160,
+              373
+            ],
+            [
+              153,
+              298
+            ]
+          ]
+        },
+        "5": {
+          "frame": 80,
+          "line": [
+            [
+              290,
+              470
+            ],
+            [
+              372,
+              556
+            ]
+          ]
+        },
+        "3": {
+          "frame": 62,
+          "line": [
+            [
+              200,
+              470
+            ],
+            [
+              83,
+              310
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        52,
+        59,
+        62,
+        65,
+        80
+      ],
+      "impact_face_review": {
+        "frame": 65,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 59,
+        "arm": "anatomical_right",
+        "status": "obscured"
+      }
+    },
+    "eduardo_1_15": {
+      "clip_sha256": "91e9a5542cef1428a946d39b77900a49c0d02376378e9092a8bc18731f3780ca",
+      "start": 306.603944,
+      "source_sha256": "5753d1b07fa98198819f693673880a169bcb55ddd6dceae6be6bdbb070675a2b",
+      "guide": {
+        "hosel": [
+          386,
+          828
+        ],
+        "toe": [
+          411,
+          820
+        ],
+        "grip": [
+          244,
+          610
+        ],
+        "shoulder": [
+          226,
+          461
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 48,
+          "line": [
+            [
+              127,
+              403
+            ],
+            [
+              11,
+              298
+            ]
+          ]
+        },
+        "2": {
+          "frame": 57,
+          "line": [
+            [
+              160,
+              380
+            ],
+            [
+              164,
+              317
+            ]
+          ]
+        },
+        "5": {
+          "frame": 79,
+          "line": [
+            [
+              251,
+              445
+            ],
+            [
+              296,
+              487
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        48,
+        57,
+        62,
+        64,
+        79
+      ],
+      "impact_face_review": {
+        "frame": 64,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 57,
+        "arm": "anatomical_right",
+        "status": "obscured"
+      }
+    },
+    "eduardo_1_16": {
+      "clip_sha256": "4dde6e4eb1f52c267453e32e7bd2bd318f84dbcce87053821db7317a4671702a",
+      "start": 321.691087,
+      "source_sha256": "5753d1b07fa98198819f693673880a169bcb55ddd6dceae6be6bdbb070675a2b",
+      "guide": {
+        "hosel": [
+          391,
+          825
+        ],
+        "toe": [
+          416,
+          817
+        ],
+        "grip": [
+          245,
+          605
+        ],
+        "shoulder": [
+          241,
+          460
+        ]
+      },
+      "marks": {
+        "2": {
+          "frame": 59,
+          "line": [
+            [
+              168,
+              384
+            ],
+            [
+              156,
+              302
+            ]
+          ]
+        },
+        "1": {
+          "frame": 50,
+          "line": [
+            [
+              154,
+              428
+            ],
+            [
+              31,
+              299
+            ]
+          ]
+        },
+        "5": {
+          "frame": 81,
+          "line": [
+            [
+              298,
+              459
+            ],
+            [
+              384,
+              552
+            ]
+          ]
+        },
+        "3": {
+          "frame": 63,
+          "line": [
+            [
+              192,
+              500
+            ],
+            [
+              85,
+              337
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        50,
+        59,
+        63,
+        66,
+        81
+      ],
+      "impact_face_review": {
+        "frame": 66,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 59,
+        "arm": "anatomical_right",
+        "status": "obscured"
+      }
+    },
+    "eduardo_1_17": {
+      "clip_sha256": "796c9adf1d827917aa04c8ea99594cec4928813f5a66d357cde9dfa61325eaaa",
+      "start": 335.740201,
+      "source_sha256": "5753d1b07fa98198819f693673880a169bcb55ddd6dceae6be6bdbb070675a2b",
+      "guide": {
+        "hosel": [
+          396,
+          822
+        ],
+        "toe": [
+          419,
+          812
+        ],
+        "grip": [
+          260,
+          610
+        ],
+        "shoulder": [
+          244,
+          462
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 50,
+          "line": [
+            [
+              130,
+              407
+            ],
+            [
+              7,
+              276
+            ]
+          ]
+        },
+        "2": {
+          "frame": 59,
+          "line": [
+            [
+              152,
+              362
+            ],
+            [
+              117,
+              277
+            ]
+          ]
+        },
+        "5": {
+          "frame": 80,
+          "line": [
+            [
+              264,
+              459
+            ],
+            [
+              358,
+              545
+            ]
+          ]
+        },
+        "3": {
+          "frame": 62,
+          "line": [
+            [
+              192,
+              468
+            ],
+            [
+              69,
+              294
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        50,
+        59,
+        62,
+        65,
+        80
+      ],
+      "impact_face_review": {
+        "frame": 65,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 59,
+        "arm": "anatomical_right",
+        "status": "obscured"
+      }
+    },
+    "eduardo_1_18": {
+      "clip_sha256": "9fe5987472f2264d8355e0adebaf26b15050cfeb3af8221b7fa4ffcd4890a4b6",
+      "start": 350.172331,
+      "source_sha256": "5753d1b07fa98198819f693673880a169bcb55ddd6dceae6be6bdbb070675a2b",
+      "guide": {
+        "hosel": [
+          395,
+          824
+        ],
+        "toe": [
+          418,
+          815
+        ],
+        "grip": [
+          251,
+          609
+        ],
+        "shoulder": [
+          247,
+          462
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 49,
+          "line": [
+            [
+              145,
+              410
+            ],
+            [
+              41,
+              272
+            ]
+          ]
+        },
+        "2": {
+          "frame": 60,
+          "line": [
+            [
+              164,
+              378
+            ],
+            [
+              86,
+              228
+            ]
+          ]
+        },
+        "5": {
+          "frame": 80,
+          "line": [
+            [
+              279,
+              466
+            ],
+            [
+              365,
+              541
+            ]
+          ]
+        },
+        "3": {
+          "frame": 63,
+          "line": [
+            [
+              285,
+              609
+            ],
+            [
+              317,
+              692
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        49,
+        60,
+        63,
+        65,
+        80
+      ],
+      "impact_face_review": {
+        "frame": 65,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 60,
+        "arm": "anatomical_right",
+        "status": "obscured"
+      }
+    },
+    "eduardo_1_19": {
+      "clip_sha256": "10924c57ebcc4338ee803b84e81a9d0a0faad4e8637cb0711f1c9a7d09607e10",
+      "start": 379.762357,
+      "source_sha256": "5753d1b07fa98198819f693673880a169bcb55ddd6dceae6be6bdbb070675a2b",
+      "guide": {
+        "hosel": [
+          399,
+          827
+        ],
+        "toe": [
+          423,
+          817
+        ],
+        "grip": [
+          257,
+          610
+        ],
+        "shoulder": [
+          241,
+          462
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 50,
+          "line": [
+            [
+              138,
+              407
+            ],
+            [
+              34,
+              283
+            ]
+          ]
+        },
+        "2": {
+          "frame": 59,
+          "line": [
+            [
+              164,
+              384
+            ],
+            [
+              145,
+              291
+            ]
+          ]
+        },
+        "5": {
+          "frame": 80,
+          "line": [
+            [
+              287,
+              470
+            ],
+            [
+              369,
+              545
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        50,
+        59,
+        63,
+        65,
+        80
+      ],
+      "impact_face_review": {
+        "frame": 65,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 59,
+        "arm": "anatomical_right",
+        "status": "obscured"
+      }
+    },
+    "eduardo_1_20": {
+      "clip_sha256": "459d7506206984e1e7bfafa4a18aa28ba0245547764d96234959bc919312754f",
+      "start": 404.404058,
+      "source_sha256": "5753d1b07fa98198819f693673880a169bcb55ddd6dceae6be6bdbb070675a2b",
+      "guide": {
+        "hosel": [
+          391,
+          822
+        ],
+        "toe": [
+          415,
+          811
+        ],
+        "grip": [
+          255,
+          604
+        ],
+        "shoulder": [
+          236,
+          459
+        ]
+      },
+      "marks": {
+        "1": {
+          "frame": 50,
+          "line": [
+            [
+              134,
+              410
+            ],
+            [
+              22,
+              280
+            ]
+          ]
+        },
+        "2": {
+          "frame": 59,
+          "line": [
+            [
+              168,
+              384
+            ],
+            [
+              164,
+              309
+            ]
+          ]
+        },
+        "5": {
+          "frame": 83,
+          "line": [
+            [
+              277,
+              439
+            ],
+            [
+              341,
+              478
+            ]
+          ]
+        },
+        "3": {
+          "frame": 64,
+          "line": [
+            [
+              269,
+              596
+            ],
+            [
+              304,
+              692
+            ]
+          ]
+        }
+      },
+      "checkpoints": [
+        0,
+        50,
+        59,
+        64,
+        66,
+        83
+      ],
+      "impact_face_review": {
+        "frame": 66,
+        "direction": "down_toward_ball_area",
+        "cue": "face profile"
+      },
+      "top_trail_elbow": {
+        "frame": 59,
+        "arm": "anatomical_right",
+        "status": "obscured"
+      }
+    }
+  }
+}

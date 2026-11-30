@@ -15,6 +15,11 @@ for(let side=0;side<2;side++){
   const wrist=forearm.mesh.localToWorld(localAxis.clone().multiplyScalar(.5));
   maxWristGap=Math.max(maxWristGap,wrist.distanceTo(palm));
 }
+if(i===0)assert(Math.abs(rig.shoes[0].rotation.y-rig.shoeYaw[0])<1e-6);
+if(i/row.fps>=rig.impact+.58){
+  const leadToe=new THREE.Vector3(0,0,1).applyQuaternion(rig.shoes[0].quaternion);
+  assert(leadToe.z<-.75 && Math.abs(leadToe.y)<1e-6);
+}
 maxHoselGap=Math.max(maxHoselGap,rig.shaft.localToWorld(localAxis.clone().multiplyScalar(.5)).distanceTo(rig.clubhead.position));
 frames++}}
 assert(Math.abs(maxHandGap-.062)<1e-6);

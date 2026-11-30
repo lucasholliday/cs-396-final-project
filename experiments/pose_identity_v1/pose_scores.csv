@@ -1,0 +1,385 @@
+shot,frame,finish,method,identified,ankle_error_px
+andrew_1_01,45,False,Full,1.0,3.50629933512623
+andrew_1_01,45,False,Apple Vision,1.0,5.17620796360171
+andrew_1_01,45,False,World,1.0,
+andrew_1_01,45,False,Guided avatar,1.0,
+andrew_1_01,45,False,Avatar,1.0,
+andrew_1_01,45,False,Stance,1.0,3.50629933512623
+andrew_1_01,45,False,Heavy,1.0,3.1152922082593824
+andrew_1_01,45,False,PoseFormer,1.0,
+andrew_1_01,66,True,Full,0.0,6.73357363462225
+andrew_1_01,66,True,Apple Vision,0.0,9.258906587736417
+andrew_1_01,66,True,World,1.0,
+andrew_1_01,66,True,Guided avatar,1.0,
+andrew_1_01,66,True,Avatar,1.0,
+andrew_1_01,66,True,Stance,0.0,6.73357363462225
+andrew_1_01,66,True,Heavy,1.0,6.9301593484355655
+andrew_1_01,66,True,PoseFormer,1.0,
+andrew_1_01,77,True,Full,1.0,6.985592579372906
+andrew_1_01,77,True,Apple Vision,1.0,4.366191215234707
+andrew_1_01,77,True,World,1.0,
+andrew_1_01,77,True,Guided avatar,1.0,
+andrew_1_01,77,True,Avatar,1.0,
+andrew_1_01,77,True,Stance,1.0,6.985592579372906
+andrew_1_01,77,True,Heavy,1.0,6.862719802193178
+andrew_1_01,77,True,PoseFormer,1.0,
+andrew_1_01,87,True,Full,1.0,9.358269861057359
+andrew_1_01,87,True,Apple Vision,1.0,3.799011804195561
+andrew_1_01,87,True,World,1.0,
+andrew_1_01,87,True,Guided avatar,1.0,
+andrew_1_01,87,True,Avatar,1.0,
+andrew_1_01,87,True,Stance,1.0,9.358269861057359
+andrew_1_01,87,True,Heavy,1.0,8.43188428666576
+andrew_1_01,87,True,PoseFormer,1.0,
+andrew_1_11,44,False,Full,1.0,3.1461197180674088
+andrew_1_11,44,False,Apple Vision,1.0,3.638422038942374
+andrew_1_11,44,False,World,1.0,
+andrew_1_11,44,False,Guided avatar,1.0,
+andrew_1_11,44,False,Avatar,1.0,
+andrew_1_11,44,False,Stance,1.0,3.1461197180674088
+andrew_1_11,44,False,Heavy,1.0,2.8538920865766375
+andrew_1_11,44,False,PoseFormer,1.0,
+andrew_1_11,65,True,Full,0.0,8.12095590741425
+andrew_1_11,65,True,Apple Vision,0.0,9.910543585323778
+andrew_1_11,65,True,World,0.0,
+andrew_1_11,65,True,Guided avatar,1.0,
+andrew_1_11,65,True,Avatar,0.0,
+andrew_1_11,65,True,Stance,0.0,8.12095590741425
+andrew_1_11,65,True,Heavy,0.0,7.868002835448069
+andrew_1_11,65,True,PoseFormer,0.0,
+andrew_1_11,75,True,Full,1.0,7.344382747243622
+andrew_1_11,75,True,Apple Vision,1.0,5.997210765107825
+andrew_1_11,75,True,World,1.0,
+andrew_1_11,75,True,Guided avatar,1.0,
+andrew_1_11,75,True,Avatar,1.0,
+andrew_1_11,75,True,Stance,1.0,7.344382747243622
+andrew_1_11,75,True,Heavy,1.0,6.603807115937675
+andrew_1_11,75,True,PoseFormer,1.0,
+andrew_1_11,86,True,Full,1.0,10.99569456787702
+andrew_1_11,86,True,Apple Vision,1.0,5.333525598124873
+andrew_1_11,86,True,World,1.0,
+andrew_1_11,86,True,Guided avatar,1.0,
+andrew_1_11,86,True,Avatar,1.0,
+andrew_1_11,86,True,Stance,1.0,10.99569456787702
+andrew_1_11,86,True,Heavy,1.0,7.874885785072678
+andrew_1_11,86,True,PoseFormer,1.0,
+eduardo_1_01,49,False,Full,1.0,4.762659003007947
+eduardo_1_01,49,False,Apple Vision,1.0,4.735203908589044
+eduardo_1_01,49,False,World,1.0,
+eduardo_1_01,49,False,Guided avatar,1.0,
+eduardo_1_01,49,False,Avatar,1.0,
+eduardo_1_01,49,False,Stance,1.0,4.762659003007947
+eduardo_1_01,49,False,Heavy,1.0,3.3121772472642625
+eduardo_1_01,49,False,PoseFormer,1.0,
+eduardo_1_01,70,True,Full,1.0,5.26338924602174
+eduardo_1_01,70,True,Apple Vision,1.0,3.869133262823298
+eduardo_1_01,70,True,World,1.0,
+eduardo_1_01,70,True,Guided avatar,1.0,
+eduardo_1_01,70,True,Avatar,1.0,
+eduardo_1_01,70,True,Stance,1.0,5.26338924602174
+eduardo_1_01,70,True,Heavy,1.0,3.6145381439143476
+eduardo_1_01,70,True,PoseFormer,1.0,
+eduardo_1_01,80,True,Full,1.0,2.6310909610633098
+eduardo_1_01,80,True,Apple Vision,1.0,6.286360811790608
+eduardo_1_01,80,True,World,1.0,
+eduardo_1_01,80,True,Guided avatar,1.0,
+eduardo_1_01,80,True,Avatar,1.0,
+eduardo_1_01,80,True,Stance,1.0,2.6310909610633098
+eduardo_1_01,80,True,Heavy,1.0,3.529623144533914
+eduardo_1_01,80,True,PoseFormer,1.0,
+eduardo_1_01,91,True,Full,1.0,3.3082433631722683
+eduardo_1_01,91,True,Apple Vision,1.0,4.334716803775798
+eduardo_1_01,91,True,World,1.0,
+eduardo_1_01,91,True,Guided avatar,1.0,
+eduardo_1_01,91,True,Avatar,1.0,
+eduardo_1_01,91,True,Stance,1.0,3.3082433631722683
+eduardo_1_01,91,True,Heavy,1.0,3.8394546367523072
+eduardo_1_01,91,True,PoseFormer,1.0,
+eduardo_1_19,50,False,Full,1.0,5.705970144520236
+eduardo_1_19,50,False,Apple Vision,1.0,4.836721023755315
+eduardo_1_19,50,False,World,1.0,
+eduardo_1_19,50,False,Guided avatar,1.0,
+eduardo_1_19,50,False,Avatar,1.0,
+eduardo_1_19,50,False,Stance,1.0,5.705970144520236
+eduardo_1_19,50,False,Heavy,1.0,3.501206544507765
+eduardo_1_19,50,False,PoseFormer,1.0,
+eduardo_1_19,71,True,Full,1.0,6.4433003963679605
+eduardo_1_19,71,True,Apple Vision,1.0,7.471409852577372
+eduardo_1_19,71,True,World,1.0,
+eduardo_1_19,71,True,Guided avatar,1.0,
+eduardo_1_19,71,True,Avatar,1.0,
+eduardo_1_19,71,True,Stance,1.0,6.4433003963679605
+eduardo_1_19,71,True,Heavy,1.0,5.42852011333571
+eduardo_1_19,71,True,PoseFormer,1.0,
+eduardo_1_19,81,True,Full,1.0,2.8498216750716967
+eduardo_1_19,81,True,Apple Vision,1.0,7.328922307322216
+eduardo_1_19,81,True,World,0.0,
+eduardo_1_19,81,True,Guided avatar,1.0,
+eduardo_1_19,81,True,Avatar,1.0,
+eduardo_1_19,81,True,Stance,1.0,2.8498216750716967
+eduardo_1_19,81,True,Heavy,1.0,3.307190233411867
+eduardo_1_19,81,True,PoseFormer,1.0,
+eduardo_1_19,92,True,Full,1.0,3.630308208969768
+eduardo_1_19,92,True,Apple Vision,1.0,5.917415883141123
+eduardo_1_19,92,True,World,1.0,
+eduardo_1_19,92,True,Guided avatar,1.0,
+eduardo_1_19,92,True,Avatar,1.0,
+eduardo_1_19,92,True,Stance,1.0,3.630308208969768
+eduardo_1_19,92,True,Heavy,1.0,3.099433535242335
+eduardo_1_19,92,True,PoseFormer,0.0,
+lucas_1_01,44,False,Full,1.0,2.697706345245837
+lucas_1_01,44,False,Apple Vision,1.0,3.566235865379509
+lucas_1_01,44,False,World,1.0,
+lucas_1_01,44,False,Guided avatar,1.0,
+lucas_1_01,44,False,Avatar,1.0,
+lucas_1_01,44,False,Stance,1.0,2.697706345245837
+lucas_1_01,44,False,Heavy,1.0,2.126083379456884
+lucas_1_01,44,False,PoseFormer,1.0,
+lucas_1_01,65,True,Full,1.0,5.763120628374392
+lucas_1_01,65,True,Apple Vision,1.0,6.720671268128373
+lucas_1_01,65,True,World,1.0,
+lucas_1_01,65,True,Guided avatar,1.0,
+lucas_1_01,65,True,Avatar,1.0,
+lucas_1_01,65,True,Stance,1.0,5.763120628374392
+lucas_1_01,65,True,Heavy,1.0,4.485548214172805
+lucas_1_01,65,True,PoseFormer,1.0,
+lucas_1_01,75,True,Full,1.0,5.1867617709373555
+lucas_1_01,75,True,Apple Vision,1.0,4.034658027253083
+lucas_1_01,75,True,World,1.0,
+lucas_1_01,75,True,Guided avatar,1.0,
+lucas_1_01,75,True,Avatar,1.0,
+lucas_1_01,75,True,Stance,1.0,5.1867617709373555
+lucas_1_01,75,True,Heavy,1.0,1.2712285502740373
+lucas_1_01,75,True,PoseFormer,1.0,
+lucas_1_01,86,True,Full,1.0,6.669065048590093
+lucas_1_01,86,True,Apple Vision,1.0,5.509361120604145
+lucas_1_01,86,True,World,1.0,
+lucas_1_01,86,True,Guided avatar,1.0,
+lucas_1_01,86,True,Avatar,1.0,
+lucas_1_01,86,True,Stance,1.0,6.669065048590093
+lucas_1_01,86,True,Heavy,1.0,2.969700400519489
+lucas_1_01,86,True,PoseFormer,1.0,
+rohan_1_01,60,False,Full,1.0,3.4323911136966676
+rohan_1_01,60,False,Apple Vision,1.0,2.100144286609657
+rohan_1_01,60,False,World,1.0,
+rohan_1_01,60,False,Guided avatar,1.0,
+rohan_1_01,60,False,Avatar,1.0,
+rohan_1_01,60,False,Stance,1.0,3.4323911136966676
+rohan_1_01,60,False,Heavy,1.0,2.4622168118137933
+rohan_1_01,60,False,PoseFormer,1.0,
+rohan_1_01,81,True,Full,1.0,5.897606752265517
+rohan_1_01,81,True,Apple Vision,1.0,6.27435323536933
+rohan_1_01,81,True,World,1.0,
+rohan_1_01,81,True,Guided avatar,1.0,
+rohan_1_01,81,True,Avatar,1.0,
+rohan_1_01,81,True,Stance,1.0,5.897606752265517
+rohan_1_01,81,True,Heavy,1.0,4.1950667426856265
+rohan_1_01,81,True,PoseFormer,1.0,
+rohan_1_01,91,True,Full,1.0,7.386832104475708
+rohan_1_01,91,True,Apple Vision,1.0,5.4769961563933585
+rohan_1_01,91,True,World,1.0,
+rohan_1_01,91,True,Guided avatar,1.0,
+rohan_1_01,91,True,Avatar,1.0,
+rohan_1_01,91,True,Stance,1.0,7.386832104475708
+rohan_1_01,91,True,Heavy,1.0,5.235420567885094
+rohan_1_01,91,True,PoseFormer,1.0,
+rohan_1_01,102,True,Full,1.0,8.885904817479759
+rohan_1_01,102,True,Apple Vision,1.0,7.608760858844412
+rohan_1_01,102,True,World,1.0,
+rohan_1_01,102,True,Guided avatar,1.0,
+rohan_1_01,102,True,Avatar,1.0,
+rohan_1_01,102,True,Stance,1.0,8.885904817479759
+rohan_1_01,102,True,Heavy,1.0,6.739419648510064
+rohan_1_01,102,True,PoseFormer,1.0,
+rohan_2_01,31,False,Full,1.0,2.227259047727198
+rohan_2_01,31,False,Apple Vision,1.0,2.7078778657316604
+rohan_2_01,31,False,World,1.0,
+rohan_2_01,31,False,Guided avatar,1.0,
+rohan_2_01,31,False,Avatar,1.0,
+rohan_2_01,31,False,Stance,1.0,2.227259047727198
+rohan_2_01,31,False,Heavy,1.0,3.3434909157351216
+rohan_2_01,31,False,PoseFormer,1.0,
+rohan_2_01,52,True,Full,1.0,5.255159427664346
+rohan_2_01,52,True,Apple Vision,1.0,6.624825185808843
+rohan_2_01,52,True,World,1.0,
+rohan_2_01,52,True,Guided avatar,1.0,
+rohan_2_01,52,True,Avatar,1.0,
+rohan_2_01,52,True,Stance,1.0,5.255159427664346
+rohan_2_01,52,True,Heavy,1.0,5.115741526334782
+rohan_2_01,52,True,PoseFormer,1.0,
+rohan_2_01,63,True,Full,1.0,7.699508640384467
+rohan_2_01,63,True,Apple Vision,1.0,6.648895906519938
+rohan_2_01,63,True,World,1.0,
+rohan_2_01,63,True,Guided avatar,1.0,
+rohan_2_01,63,True,Avatar,1.0,
+rohan_2_01,63,True,Stance,1.0,7.699508640384467
+rohan_2_01,63,True,Heavy,1.0,6.308322417143895
+rohan_2_01,63,True,PoseFormer,1.0,
+rohan_2_01,73,True,Full,1.0,6.795912646820682
+rohan_2_01,73,True,Apple Vision,1.0,7.087532523150573
+rohan_2_01,73,True,World,1.0,
+rohan_2_01,73,True,Guided avatar,1.0,
+rohan_2_01,73,True,Avatar,1.0,
+rohan_2_01,73,True,Stance,1.0,6.795912646820682
+rohan_2_01,73,True,Heavy,1.0,6.189882949422916
+rohan_2_01,73,True,PoseFormer,1.0,
+rohan_2_07,31,False,Full,1.0,3.317271157575167
+rohan_2_07,31,False,Apple Vision,1.0,3.9345299151487305
+rohan_2_07,31,False,World,1.0,
+rohan_2_07,31,False,Guided avatar,1.0,
+rohan_2_07,31,False,Avatar,1.0,
+rohan_2_07,31,False,Stance,1.0,3.317271157575167
+rohan_2_07,31,False,Heavy,1.0,2.8158942538929974
+rohan_2_07,31,False,PoseFormer,1.0,
+rohan_2_07,52,True,Full,1.0,6.8086746557998605
+rohan_2_07,52,True,Apple Vision,1.0,6.572846389974499
+rohan_2_07,52,True,World,1.0,
+rohan_2_07,52,True,Guided avatar,1.0,
+rohan_2_07,52,True,Avatar,1.0,
+rohan_2_07,52,True,Stance,1.0,6.8086746557998605
+rohan_2_07,52,True,Heavy,1.0,5.815115304954908
+rohan_2_07,52,True,PoseFormer,1.0,
+rohan_2_07,63,True,Full,1.0,10.904346341685693
+rohan_2_07,63,True,Apple Vision,1.0,11.796859523567097
+rohan_2_07,63,True,World,0.0,
+rohan_2_07,63,True,Guided avatar,1.0,
+rohan_2_07,63,True,Avatar,0.0,
+rohan_2_07,63,True,Stance,1.0,10.904346341685693
+rohan_2_07,63,True,Heavy,1.0,9.50257654847331
+rohan_2_07,63,True,PoseFormer,0.0,
+rohan_2_07,73,True,Full,1.0,13.069932973189175
+rohan_2_07,73,True,Apple Vision,1.0,10.52729547672782
+rohan_2_07,73,True,World,0.0,
+rohan_2_07,73,True,Guided avatar,0.0,
+rohan_2_07,73,True,Avatar,0.0,
+rohan_2_07,73,True,Stance,1.0,13.069932973189175
+rohan_2_07,73,True,Heavy,1.0,8.571142605350982
+rohan_2_07,73,True,PoseFormer,0.0,
+rohan_2_10,30,False,Full,1.0,1.651712802075327
+rohan_2_10,30,False,Apple Vision,1.0,2.348995179984973
+rohan_2_10,30,False,World,1.0,
+rohan_2_10,30,False,Guided avatar,1.0,
+rohan_2_10,30,False,Avatar,1.0,
+rohan_2_10,30,False,Stance,1.0,1.651712802075327
+rohan_2_10,30,False,Heavy,1.0,2.006884358602492
+rohan_2_10,30,False,PoseFormer,1.0,
+rohan_2_10,51,True,Full,1.0,5.795713299922021
+rohan_2_10,51,True,Apple Vision,1.0,7.47717230151353
+rohan_2_10,51,True,World,1.0,
+rohan_2_10,51,True,Guided avatar,1.0,
+rohan_2_10,51,True,Avatar,1.0,
+rohan_2_10,51,True,Stance,1.0,5.795713299922021
+rohan_2_10,51,True,Heavy,1.0,5.904856420529043
+rohan_2_10,51,True,PoseFormer,1.0,
+rohan_2_10,61,True,Full,1.0,11.98511476661944
+rohan_2_10,61,True,Apple Vision,1.0,9.698570888473679
+rohan_2_10,61,True,World,1.0,
+rohan_2_10,61,True,Guided avatar,1.0,
+rohan_2_10,61,True,Avatar,1.0,
+rohan_2_10,61,True,Stance,1.0,11.98511476661944
+rohan_2_10,61,True,Heavy,1.0,9.480494009270304
+rohan_2_10,61,True,PoseFormer,1.0,
+rohan_2_10,72,True,Full,1.0,11.40229502367332
+rohan_2_10,72,True,Apple Vision,1.0,9.317685532695252
+rohan_2_10,72,True,World,1.0,
+rohan_2_10,72,True,Guided avatar,1.0,
+rohan_2_10,72,True,Avatar,1.0,
+rohan_2_10,72,True,Stance,1.0,11.40229502367332
+rohan_2_10,72,True,Heavy,1.0,7.26893829916704
+rohan_2_10,72,True,PoseFormer,0.0,
+sid_1_01,45,False,Full,1.0,5.630115696805666
+sid_1_01,45,False,Apple Vision,1.0,5.299431314182359
+sid_1_01,45,False,World,1.0,
+sid_1_01,45,False,Guided avatar,1.0,
+sid_1_01,45,False,Avatar,1.0,
+sid_1_01,45,False,Stance,1.0,5.630115696805666
+sid_1_01,45,False,Heavy,1.0,4.852909263976098
+sid_1_01,45,False,PoseFormer,1.0,
+sid_1_01,66,True,Full,1.0,8.76892702540914
+sid_1_01,66,True,Apple Vision,1.0,9.007698057088415
+sid_1_01,66,True,World,1.0,
+sid_1_01,66,True,Guided avatar,1.0,
+sid_1_01,66,True,Avatar,1.0,
+sid_1_01,66,True,Stance,1.0,8.76892702540914
+sid_1_01,66,True,Heavy,1.0,7.1208308177032595
+sid_1_01,66,True,PoseFormer,1.0,
+sid_1_01,76,True,Full,1.0,2.116927509039556
+sid_1_01,76,True,Apple Vision,1.0,6.122274519135177
+sid_1_01,76,True,World,1.0,
+sid_1_01,76,True,Guided avatar,1.0,
+sid_1_01,76,True,Avatar,1.0,
+sid_1_01,76,True,Stance,1.0,2.116927509039556
+sid_1_01,76,True,Heavy,1.0,5.399081172873451
+sid_1_01,76,True,PoseFormer,1.0,
+sid_1_01,87,True,Full,0.0,9.871509424743243
+sid_1_01,87,True,Apple Vision,1.0,6.308978369155932
+sid_1_01,87,True,World,0.0,
+sid_1_01,87,True,Guided avatar,0.0,
+sid_1_01,87,True,Avatar,0.0,
+sid_1_01,87,True,Stance,0.0,9.871509424743243
+sid_1_01,87,True,Heavy,0.0,10.59255708484575
+sid_1_01,87,True,PoseFormer,1.0,
+sid_1_16,43,False,Full,1.0,6.109765313300688
+sid_1_16,43,False,Apple Vision,1.0,5.739036268959383
+sid_1_16,43,False,World,1.0,
+sid_1_16,43,False,Guided avatar,1.0,
+sid_1_16,43,False,Avatar,1.0,
+sid_1_16,43,False,Stance,1.0,6.109765313300688
+sid_1_16,43,False,Heavy,1.0,3.7104448699075125
+sid_1_16,43,False,PoseFormer,1.0,
+sid_1_16,64,True,Full,1.0,6.8570991324556605
+sid_1_16,64,True,Apple Vision,1.0,6.349441596991911
+sid_1_16,64,True,World,1.0,
+sid_1_16,64,True,Guided avatar,1.0,
+sid_1_16,64,True,Avatar,1.0,
+sid_1_16,64,True,Stance,1.0,6.8570991324556605
+sid_1_16,64,True,Heavy,1.0,6.362061363186733
+sid_1_16,64,True,PoseFormer,1.0,
+sid_1_16,75,True,Full,1.0,6.286045567562503
+sid_1_16,75,True,Apple Vision,1.0,6.288537901321252
+sid_1_16,75,True,World,1.0,
+sid_1_16,75,True,Guided avatar,1.0,
+sid_1_16,75,True,Avatar,1.0,
+sid_1_16,75,True,Stance,1.0,6.286045567562503
+sid_1_16,75,True,Heavy,1.0,7.123574669594531
+sid_1_16,75,True,PoseFormer,1.0,
+sid_1_16,85,True,Full,1.0,5.075758649022411
+sid_1_16,85,True,Apple Vision,1.0,6.573893613259571
+sid_1_16,85,True,World,1.0,
+sid_1_16,85,True,Guided avatar,1.0,
+sid_1_16,85,True,Avatar,1.0,
+sid_1_16,85,True,Stance,1.0,5.075758649022411
+sid_1_16,85,True,Heavy,1.0,6.668049504928272
+sid_1_16,85,True,PoseFormer,1.0,
+sid_1_18,45,False,Full,1.0,7.060514321139256
+sid_1_18,45,False,Apple Vision,1.0,7.382546036198233
+sid_1_18,45,False,World,1.0,
+sid_1_18,45,False,Guided avatar,1.0,
+sid_1_18,45,False,Avatar,1.0,
+sid_1_18,45,False,Stance,1.0,7.060514321139256
+sid_1_18,45,False,Heavy,1.0,4.679190386544363
+sid_1_18,45,False,PoseFormer,1.0,
+sid_1_18,66,True,Full,0.0,8.844094351591213
+sid_1_18,66,True,Apple Vision,0.0,9.289617711757868
+sid_1_18,66,True,World,0.0,
+sid_1_18,66,True,Guided avatar,0.0,
+sid_1_18,66,True,Avatar,0.0,
+sid_1_18,66,True,Stance,0.0,8.844094351591213
+sid_1_18,66,True,Heavy,0.0,7.915199796185928
+sid_1_18,66,True,PoseFormer,1.0,
+sid_1_18,76,True,Full,1.0,2.653980386121898
+sid_1_18,76,True,Apple Vision,1.0,4.48004149547751
+sid_1_18,76,True,World,1.0,
+sid_1_18,76,True,Guided avatar,1.0,
+sid_1_18,76,True,Avatar,1.0,
+sid_1_18,76,True,Stance,1.0,2.653980386121898
+sid_1_18,76,True,Heavy,1.0,4.440241487322824
+sid_1_18,76,True,PoseFormer,1.0,
+sid_1_18,87,True,Full,1.0,6.178379075631431
+sid_1_18,87,True,Apple Vision,1.0,6.196816539396316
+sid_1_18,87,True,World,1.0,
+sid_1_18,87,True,Guided avatar,1.0,
+sid_1_18,87,True,Avatar,1.0,
+sid_1_18,87,True,Stance,1.0,6.178379075631431
+sid_1_18,87,True,Heavy,1.0,4.967765367863777
+sid_1_18,87,True,PoseFormer,1.0,

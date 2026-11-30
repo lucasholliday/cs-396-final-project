@@ -106,11 +106,11 @@
 <div class="tag" style="background:#132e3d;color:#38bdf8;border:1px solid #0284c7;display:inline-block;padding:3px 10px;border-radius:5px;font-weight:700">CVPR 2023 · Frequency-Domain Spatio-Temporal 3D Lifting</div>
 <h2 style="margin:8px 0 4px 0;font-size:24px;color:#f8fafc">PoseFormerV2: 3D Kinematic Skeleton &amp; Golf Club Delivery Rig</h2>
 <p class="subtitle" style="margin:0;color:#94a3b8;font-size:14px;max-width:920px">
-Replaces monocular single-frame landmark depth with frequency-domain Discrete Cosine Transform (DCT) transformer lifting (<a href="https://github.com/QitaoZhao/PoseFormerV2" target="_blank" style="color:#38bdf8;text-decoration:underline">Zhao et al., CVPR 2023</a>). Renders an authentic 17-joint kinematic skeleton with the 37.25" chrome steel shaft and forged iron clubhead dynamically attached to the golfer's wrists throughout the swing.
+The <a href="https://github.com/QitaoZhao/PoseFormerV2" target="_blank">PoseFormerV2 research model</a> estimates 3D posture from a sequence of MediaPipe image landmarks. A dashed video segment shows a detected shaft direction. A solid segment connects the grip to an assisted clubhead estimate. The 3D club uses estimated depth.
 </p>
 </div>
 <div style="display:flex;gap:8px;align-items:center">
-  <span id="pfJitterBadge" style="background:#064e3b;color:#34d399;border:1px solid #059669;padding:6px 12px;border-radius:8px;font-size:13px;font-weight:700">⚡ 62.5% Jitter Reduction vs MediaPipe</span>
+  <span id="pfJitterBadge" style="background:#064e3b;color:#34d399;border:1px solid #059669;padding:6px 12px;border-radius:8px;font-size:13px;font-weight:700">17 inferred joints · 27-frame window</span>
 </div>
 </div>
 
@@ -193,21 +193,20 @@ Replaces monocular single-frame landmark depth with frequency-domain Discrete Co
       
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px">
         <div style="background:#091620;border:1px solid #1a3344;border-radius:8px;padding:10px">
-          <span style="font-size:11px;color:#94a3b8;display:block">Wrist Speed</span>
+          <span style="font-size:11px;color:#94a3b8;display:block">Estimated grip motion</span>
           <div style="display:flex;align-items:baseline;gap:6px;margin-top:2px">
             <strong id="pfWristSpeed" style="font-size:24px;color:#34d399">0.00</strong>
-            <span style="font-size:12px;color:#6ee7b7">m/s</span>
+            <span style="font-size:12px;color:#6ee7b7">pose units / playback s</span>
           </div>
-          <span id="pfPeakWristBadge" style="font-size:11px;color:#a7f3d0;display:block;margin-top:3px">Peak: — m/s</span>
+          <span id="pfPeakWristBadge" style="font-size:11px;color:#a7f3d0;display:block;margin-top:3px">Peak —</span>
         </div>
 
         <div style="background:#091620;border:1px solid #1a3344;border-radius:8px;padding:10px">
-          <span style="font-size:11px;color:#94a3b8;display:block">Clubhead Speed</span>
+          <span style="font-size:11px;color:#94a3b8;display:block">Shaft direction source</span>
           <div style="display:flex;align-items:baseline;gap:6px;margin-top:2px">
-            <strong id="pfClubSpeed" style="font-size:24px;color:#fbbf24">0.0</strong>
-            <span style="font-size:12px;color:#fde68a">mph</span>
+            <strong id="pfShaftEvidence" style="font-size:15px;color:#fbbf24">—</strong>
           </div>
-          <span id="pfClubDeliveryBadge" style="font-size:11px;color:#fde047;display:block;margin-top:3px">Shaft: 37.25" Steel</span>
+          <span id="pfClubDeliveryBadge" style="font-size:11px;color:#fde047;display:block;margin-top:3px">Wilson Staff CB seven-iron</span>
         </div>
       </div>
 
@@ -234,11 +233,10 @@ Replaces monocular single-frame landmark depth with frequency-domain Discrete Co
 
     <!-- Frequency-Domain Architectural Breakdown -->
     <div style="background:#0f202c;border:1px solid #233e4f;border-radius:12px;padding:14px">
-      <div style="font-size:11px;font-weight:700;color:#fb923c;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px">Why PoseFormerV2 Improves Golf Pose</div>
+      <div style="font-size:11px;font-weight:700;color:#fb923c;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px">How to read this comparison</div>
       <ul style="margin:0;padding-left:18px;font-size:12px;color:#cbd5e1;line-height:1.6">
-        <li><strong>Frequency-Domain DCT Representation:</strong> By transforming 27-frame 2D joint sequences via Discrete Cosine Transform, PoseFormerV2 separates high-frequency optical noise from authentic downswing kinetics.</li>
-        <li><strong>No Monocular Wrist Depth Shudder:</strong> MediaPipe infers depth (Z) on isolated frames, causing wrists to jitter by 8–15 cm at release. PoseFormerV2 maintains a rigid, continuous grip path.</li>
-        <li><strong>Anatomical Joint Kinematics:</strong> Eliminates unnatural knee hyperextension ("flamingo legs") through spatial attention without needing manual kinematic clamping.</li>
+        <li>Both reconstructions start from the same 2D detector. A limb hidden in the video can have uncertain depth and identity.</li>
+        <li>The club follows a separate reconstruction. A single camera supplies image direction where the shaft or clubhead is visible.</li>
       </ul>
     </div>
 
@@ -1031,7 +1029,7 @@ function drawNative(){
 }
 function drawHead(i){const frames=current.observations.frames,c=$('headTrace').getContext('2d'),w=540,h=180; c.clearRect(0,0,w,h);const vals=frames.flatMap(f=>[f.head_dx_image_pct,f.head_dy_image_pct]).filter(v=>v!==null);const range=Math.max(1,...vals.map(Math.abs))*1.1;const y=v=>h/2-v/range*65,x=j=>24+j/(frames.length-1)*(w-48);c.strokeStyle='#40565f';c.beginPath();c.moveTo(24,h/2);c.lineTo(w-24,h/2);c.stroke();for(const [key,color] of [['head_dx_image_pct','#b4e7b8'],['head_dy_image_pct','#e6bc82']]){c.strokeStyle=color;c.lineWidth=2;c.beginPath();let previous=false;frames.forEach((f,j)=>{if(f[key]===null){previous=false;return}if(previous)c.lineTo(x(j),y(f[key]));else c.moveTo(x(j),y(f[key]));previous=true});c.stroke()}c.strokeStyle='#fff';c.beginPath();c.moveTo(x(i),15);c.lineTo(x(i),h-15);c.stroke();c.font='12px system-ui';c.fillStyle='#b4e7b8';c.fillText('Horizontal',28,16);c.fillStyle='#e6bc82';c.fillText('Vertical (down +)',120,16);c.fillStyle='#9cb4be';c.fillText('±'+range.toFixed(1)+'%',450,16);const f=frames[i];$('headMetric').textContent=f.head_dx_image_pct===null?'Head observation unavailable at this frame.':`At this frame: ${f.head_dx_image_pct.toFixed(2)}% horizontal; ${f.head_dy_image_pct.toFixed(2)}% vertical from the opening reference. Head landmarks pass the confidence mask in ${Math.round(current.observations.head_valid_fraction*100)}% of this clip.`;}
 function drawClubEvidence(i){const canvas=$('clubOverlay'),video=$('video'),ctx=canvas.getContext('2d');const w=canvas.clientWidth,h=canvas.clientHeight;if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}ctx.clearRect(0,0,w,h);const mark=current.club_display?.frames[i];if(mark){const scale=Math.min(w/540,h/960),ox=(w-540*scale)/2,oy=(h-960*scale)/2;ctx.strokeStyle=mark.status==='display_interpolation'?'#e6c76a':'#62f3ee';ctx.lineWidth=2;ctx.setLineDash(mark.status==='display_interpolation'?[5,4]:[]);ctx.beginPath();ctx.moveTo(ox+mark.grip[0]*scale,oy+mark.grip[1]*scale);ctx.lineTo(ox+mark.head[0]*scale,oy+mark.head[1]*scale);ctx.stroke();ctx.setLineDash([]);for(const pt of [mark.grip,mark.head]){ctx.beginPath();ctx.arc(ox+pt[0]*scale,oy+pt[1]*scale,4,0,2*Math.PI);ctx.stroke()}}const mapped=current.clubhead_frame_map?.[i];const time=mapped?.playback_s??(current.start+(video.currentTime||0));const head=current.clubhead_track||[],trail=head.filter(o=>o.playback_s<=time+.001&&o.playback_s>=time-.08);const sc=Math.min(w/540,h/960),dx=(w-540*sc)/2,dy=(h-960*sc)/2,pos=o=>[dx+o.x*.5*sc,dy+o.y*.5*sc];ctx.strokeStyle='#45ded4';ctx.lineWidth=2;for(let j=1;j<trail.length;j++){if(trail[j].frame!==trail[j-1].frame+1)continue;ctx.beginPath();ctx.moveTo(...pos(trail[j-1]));ctx.lineTo(...pos(trail[j]));ctx.stroke()}const latest=trail.at(-1),valid=latest&&Math.abs(latest.playback_s-time)<.002;if(valid){ctx.beginPath();ctx.arc(...pos(latest),6,0,2*Math.PI);ctx.stroke()}$('clubHeadMetric').textContent=valid&&Number.isFinite(latest.speed_px_per_playback_s)?'Clubhead image speed: '+Math.round(latest.speed_px_per_playback_s).toLocaleString()+' px / playback s · assisted native-frame pilot, not mph':head.length?'Native clubhead pilot: tracking unavailable at this frame.':'Full-swing clubhead tracking is not available for this shot yet.';}
-function draw(){const t=$('video').currentTime||0,i=Math.min(current.world.length-1,Math.max(0,Math.round(t*current.fps))),lm=current.landmarks[i];if(rangeScene.ready){try{rangeScene.reverseClubDepth=$('clubDepth').checked;drawRange(t);$('clubDepth').disabled=!current.club_display;$('clubStatus').textContent=rangeScene.clubStatus==='model_synthesized'?'Club direction estimated from the lead arm and grip.':rangeScene.clubStatus==='unavailable'?'Club hidden: no reviewed visual position for this frame.':rangeScene.clubStatus==='display_interpolation'?'Club: interpolated between visual anchors; depth is estimated.':'Club: approximate visual anchor; depth is estimated and second review is pending.';if($('flightDistance'))$('flightDistance').textContent=rangeScene.travelYards===null?'Carry estimate unavailable':'Estimated travel · '+Math.round(rangeScene.travelYards)+' yd'+(rangeScene.flightProgress>=1?' · landed':'')}catch(error){rangeScene.ready=false;$('renderStatus').textContent='3D rendering stopped: '+error.message+'. Video controls remain available.'}}drawHead(i);drawClubEvidence(i);drawNative();const phases=phaseList();let phase=phases[0];for(const p of phases)if(t>=p.t)phase=p;$('phaseTitle').textContent=phase.name;$('tip').textContent='Review prompt: '+phase.tip;const wrists=lm?Math.min(lm[15][3],lm[16][3]):0;$('observation').textContent=wrists<.6?'Hands are uncertain in this frame. Use the original video to review grip, wrist position and club path; the avatar fills in a plausible grip for continuity.':'Both wrist landmarks pass the display confidence threshold in this frame. This supports visual review, but does not validate wrist angles or club position.';$('time').textContent='Source playback '+(current.start+t).toFixed(3)+' s · review frame '+i+' (30 fps)';if(document.activeElement!==$('timeline'))$('timeline').value=t;requestAnimationFrame(draw)}
+function draw(){const t=$('video').currentTime||0,i=Math.min(current.world.length-1,Math.max(0,Math.round(t*current.fps))),lm=current.landmarks[i];if(rangeScene.ready){try{rangeScene.reverseClubDepth=$('clubDepth').checked;drawRange(t);$('clubDepth').disabled=!current.club_display;if($('flightDistance'))$('flightDistance').textContent=rangeScene.travelYards===null?'Carry estimate unavailable':'Estimated travel · '+Math.round(rangeScene.travelYards)+' yd'+(rangeScene.flightProgress>=1?' · landed':'')}catch(error){rangeScene.ready=false;$('renderStatus').textContent='3D rendering stopped: '+error.message+'. Video controls remain available.'}}drawHead(i);drawClubEvidence(i);drawNative();const phases=phaseList();let phase=phases[0];for(const p of phases)if(t>=p.t)phase=p;$('phaseTitle').textContent=phase.name;$('tip').textContent='Review prompt: '+phase.tip;const wrists=lm?Math.min(lm[15][3],lm[16][3]):0;$('observation').textContent=wrists<.6?'Hands are uncertain in this frame. Use the original video to review grip, wrist position and club path; the avatar fills in a plausible grip for continuity.':'Both wrist landmarks pass the display confidence threshold in this frame. This supports visual review, but does not validate wrist angles or club position.';$('time').textContent='Source playback '+(current.start+t).toFixed(3)+' s · review frame '+i+' (30 fps)';if(document.activeElement!==$('timeline'))$('timeline').value=t;requestAnimationFrame(draw)}
 let rangeScene;try{rangeScene=new SwingRange($('world'))}catch(error){rangeScene={ready:false,error:error.message,update(){}}} $('renderStatus').textContent=rangeScene.ready?'3D range · estimated pose · assisted club pilot · schematic flight':'3D rendering unavailable: this browser needs WebGL. Video and measurements remain available.';
 let clockSeconds=0,clockStarted=null,rangeRate=1;
 function rangeTime(now){
@@ -1046,6 +1044,12 @@ function drawRange(videoTime){
   const seconds=rangeTime(now);
   rangeScene.centerline.visible=$('rangeCenterline').checked;
   rangeScene.update(current,synced?videoTime:seconds,0,!synced);
+  const source=rangeScene.clubStatus;
+  $('clubStatus').textContent=source==='shaft contrast'?'Video shaft direction with estimated depth.':
+    source==='seeded optical flow'?'Clubhead followed from a reviewed image point. Depth is estimated.':
+    source==='display_interpolation'?'Club direction interpolated between reviewed frames.':
+    source==='model_synthesized'||source==='range reconstruction'?'Club direction reconstructed through a gap in the visual track.':
+    'Club direction from an assisted image estimate.';
   if(!synced && seconds>=rangeScene.endTime){
     clockSeconds=rangeScene.endTime;clockStarted=null;
   }

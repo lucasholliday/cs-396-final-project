@@ -7,8 +7,11 @@ trackman_shot_labels.xlsx
 __pycache__/
 *.pyc
 outputs/
-models/
+models/*
+!models/best_trackman/
+!models/studio_camera/
 data/processed/
 .env
 *.log
 vendor/PoseFormerV2/
+AI Coach Inspo/

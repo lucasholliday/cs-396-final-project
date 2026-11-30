@@ -203,3 +203,31 @@ The golfer uses adult reference proportions with a fixed-length torso, restraine
 Restored the original landmark-driven range avatar. The hips and thighs share a trouser surface, the shoes face the ball and sit on the mat at address, and the display filters follow-through knee and ankle jitter.
 
 The pose-driven range avatar now uses a continuous clothing surface from the ankles through the knees, hips and chest. The follow-through includes an estimated trail-foot pivot about the toe.
+
+The November 25 tracking decision is MediaPipe Full with temporal facing correction and native-frame shaft contrast for the 76-shot range. Large one-frame hip reversals fell from 31 to 3. Median rendered shaft direction error on six additional clips fell from 69.1° to 7.5°. See [the decision, review images and reproduction commands](reports/pose_and_shaft_decision.md).
+
+November 28 — The independent five-tab presentation app runs at http://localhost:8000 with `.venv/bin/python scripts/app_server.py`. The archive has 76 swings and the dispersion map uses 72 labeled shots. Three use the prior held-golfer endpoint model where the current release abstained. The live demo runs MediaPipe, PoseFormerV2, source-time departure proposals, projective fitting, frozen camera inference and flight continuation. Optional sensor CSVs are attachments. The 54-test suite and a local native-video upload passed. Gemini transport and cache behavior were tested with a mock; actual remote generation remains unverified. See [studio operation and limitations](reports/presentation_studio.md).
+
+### Local coaching film room
+The presentation Coach now draws MediaPipe landmarks on the original clip and opens six cached checkpoint notes for every archive swing. Each checkpoint has a visual reference, an image-plane observation and a rehearsal cue. Session comparisons exclude the selected shot. The range lead shoe now pivots toward the target around the heel. Run the studio and select AI Swing Coach.
+
+### Club-focused swing review
+Rebuilt the Coach around the three local AI Coach Inspo references. Each of 76 archived swings has an address shaft and shoulder guide, a video-first review, impact head comparison, separate takeaway and return observations, and a three-part practice plan with demonstrations. The shaft annotation at a reviewed checkpoint is solid; corroborated moving estimates are dashed. Confirmed club overlays exist at 76 address, 76 backswing, 61 top, 67 downswing and 76 finish checkpoints. All 55 tests passed. Rebuild using the film room command in README.
+
+The coach now offers a timed, unscored breakdown with one annotation at a time. At address it covers trail-knee flex, arm hang and the shaft reference. At impact it compares head position, hip depth and projected trunk tilt. The discussion panel follows the selected annotation; all drills are on Practice plan.
+
+Re-reviewed delivery and impact face orientation across 76 archive swings. Club-plane assessment now uses a reviewed late return, two or three review frames ahead of impact. Sid 01 now sits between the guides at frame 57. Impact includes a face direction callout with an explicit eye-visibility limitation.
+
+Impact now includes an illustrative viewing cone. The opening shaft corridor stays on during the backswing. Top-of-swing right-elbow marks use short visually located segments in 55 archive clips.
+
+The coach now opens each archive shot at a selected visible finding and links practice steps to their exact annotation. Play breakdown still starts at address.
+
+The presentation studio now shows retained archive predictions only for accepted launch tracks with club coverage (54 shots). The range, shot-details replay, map filters and benchmark table use the same eligibility. Carry/total MAE is 12.03/10.16 yd. Rebuild the optional per-shot carry explanations with `.venv/bin/python scripts/cache_carry_explanations.py`.
+
+Gyro window comparison completed on the 54-shot studio cohort. See reports/gyro_window_comparison.md for held-out results and reproduction.
+
+Curvature-specific timing and lateral coupling evaluated on 54 shots. See reports/curve_coupling.md. The strongest fixed curvature window was −140 to −15 ms.
+
+The active studio and research viewer now publish 62 strict camera + club estimates, including 59 scored by LOGO. Tracking matched 69/78 reviewed points within 32 px. See [projective tracking results and reproduction](reports/projective_ball_tracking.md).
+
+The studio now scores all 65 radar-labeled shots with aligned club IMU. Three additional unregistered strikes are replayable with estimates. Current carry MAE is 12.73 yd under LOGO.

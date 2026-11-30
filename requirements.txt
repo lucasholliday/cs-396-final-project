@@ -7,3 +7,15 @@ matplotlib==3.10.8
 Pillow==12.3.0
 mediapipe==1.2.3
 opencv-contrib-python==5.1.0.95
+fastapi==0.162.5
+uvicorn==0.54.0
+python-multipart==0.0.32
+google-genai==2.33.0
+python-dotenv==1.2.4
+torch==2.14.1
+httpx==0.29.0
+torchvision==0.29.2
+timm==1.0.31
+einops==0.8.2
+torch-dct==0.1.6
+httpx2==2.14.0

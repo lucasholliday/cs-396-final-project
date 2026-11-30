@@ -1,0 +1,77 @@
+shot_id,golfer,carry,before_frames,after_frames,club,before,after,radar,reason,model_points,before_yd,after_yd
+sid_1_01,Sid,126.0,90,82,True,True,True,True,,11,137.001574,137.69614959114958
+sid_1_02,Sid,128.0,59,78,True,True,True,True,,12,132.954457,136.74645117845117
+sid_1_03,Sid,114.0,73,74,True,True,True,True,,12,105.844948,116.24831529581532
+sid_1_04,Sid,122.0,8,80,True,True,True,True,,20,127.146746,118.16348701298698
+sid_1_05,Sid,129.0,96,76,True,True,True,True,,10,137.741847,142.7985646945647
+sid_1_06,Sid,131.0,78,73,True,True,True,True,,14,136.156844,141.67944300144302
+sid_1_07,Sid,129.0,45,81,True,True,True,True,,8,128.909897,128.01669576719576
+sid_1_08,Sid,110.0,120,81,True,True,True,True,,8,119.718677,119.2790608465608
+sid_1_09,Sid,132.0,6,78,True,True,True,True,,14,139.805832,138.7900384800385
+sid_1_10,Sid,132.0,8,78,True,True,True,True,,9,130.143843,137.83668061568062
+sid_1_11,Sid,132.0,12,73,True,True,True,True,,6,138.360297,142.28394300144305
+sid_1_12,Sid,130.0,97,73,True,True,True,True,,8,135.790857,138.59826070226072
+sid_1_13,Sid,134.0,52,79,True,True,True,True,,6,132.231642,136.7888321308321
+sid_1_14,Sid,134.0,9,75,True,True,True,True,,8,96.22874,138.21749879749882
+sid_1_15,Sid,126.0,102,80,True,True,True,True,,7,126.893421,117.57626479076477
+sid_1_16,Sid,81.0,113,78,True,True,True,True,,10,72.529517,81.49750244200246
+sid_1_17,Sid,127.0,77,76,True,True,True,True,,9,132.295834,141.76845622895627
+sid_1_18,Sid,121.0,69,61,False,False,False,True,Aligned club IMU unavailable,0,,
+rohan_1_01,Rohan,20.0,44,41,True,True,True,True,,19,16.962388,17.347425925925936
+rohan_1_02,Rohan,143.0,10,86,True,False,True,True,,9,,140.2349533429533
+rohan_1_03,Rohan,,0,6,True,False,True,False,,6,,86.84394203944206
+rohan_1_04,Rohan,105.0,0,86,False,False,False,True,Aligned club IMU unavailable,0,,
+rohan_1_05,Rohan,38.0,0,0,False,False,False,True,Aligned club IMU unavailable,0,,
+rohan_2_01,Rohan,132.0,103,78,True,True,True,True,,6,128.257338,140.2349533429533
+rohan_2_02,Rohan,10.0,58,60,True,True,True,True,,25,13.673004,15.32837037037038
+rohan_2_03,Rohan,118.0,10,82,True,True,True,True,,6,121.193247,118.62636652236654
+rohan_2_04,Rohan,32.0,14,56,True,True,True,True,,14,52.290795,30.886328042328046
+rohan_2_05,Rohan,146.0,100,80,True,False,True,True,,8,,140.2349533429533
+rohan_2_06,Rohan,36.0,11,84,True,True,True,True,,12,50.536603,30.886328042328046
+rohan_2_07,Rohan,125.0,58,61,True,True,True,True,,17,103.324348,104.11238720538721
+rohan_2_08,Rohan,139.0,82,78,False,False,False,True,Aligned club IMU unavailable,0,,
+rohan_2_09,Rohan,,59,57,False,False,False,False,Aligned club IMU unavailable,0,,
+rohan_2_10,Rohan,106.0,52,48,False,False,False,True,Aligned club IMU unavailable,0,,
+lucas_1_01,Lucas,155.0,7,68,True,True,True,True,,6,138.444786,121.83647715247714
+lucas_1_02,Lucas,154.0,0,65,True,False,True,True,,5,,123.9876563251563
+lucas_1_03,Lucas,146.0,74,57,True,True,True,True,,12,139.985268,133.95812089762086
+lucas_1_04,Lucas,26.0,56,67,True,True,True,True,,19,93.725106,23.96070703370704
+lucas_1_05,Lucas,119.0,71,64,True,True,True,True,,15,115.392655,111.57053799903798
+lucas_1_06,Lucas,125.0,39,40,True,True,True,True,,14,122.567717,112.95863323713326
+lucas_1_07,Lucas,146.0,62,55,True,True,True,True,,8,137.142339,130.9817003367003
+lucas_1_08,Lucas,158.0,50,50,True,True,True,True,,6,139.959464,134.33173994523992
+lucas_1_09,Lucas,105.0,10,64,True,True,True,True,,10,100.687753,101.83853511303512
+lucas_1_10,Lucas,16.0,34,35,True,True,True,True,,19,29.343112,22.0882281977282
+lucas_1_11,Lucas,132.0,58,60,True,True,True,True,,10,128.684415,118.62946801346801
+lucas_1_12,Lucas,128.0,8,57,False,False,False,True,Aligned club IMU unavailable,0,,
+andrew_1_01,Andrew,29.0,6,56,True,False,True,True,,15,,30.04558994708995
+andrew_1_02,Andrew,73.0,8,8,True,True,True,True,,8,53.46319,78.79749326599327
+andrew_1_03,Andrew,24.0,38,41,True,True,True,True,,16,41.419008,23.76386507936508
+andrew_1_04,Andrew,21.0,6,41,True,True,True,True,,18,81.107147,25.48799735449736
+andrew_1_05,Andrew,,68,73,True,False,True,False,,20,,20.20133862433862
+andrew_1_06,Andrew,,17,19,True,False,True,False,,19,,21.705560846560843
+andrew_1_07,Andrew,27.0,14,43,True,False,True,True,,23,,28.271330687830694
+andrew_1_08,Andrew,9.0,45,46,True,True,True,True,,23,11.236916,17.77371428571428
+andrew_1_09,Andrew,81.0,12,12,True,True,True,True,,9,82.926404,84.85156228956231
+andrew_1_10,Andrew,31.0,7,60,True,True,True,True,,17,40.810706,27.982923280423286
+andrew_1_11,Andrew,83.0,4,6,False,False,False,True,Aligned club IMU unavailable,0,,
+eduardo_1_01,Eduardo,125.0,7,9,True,False,True,True,,7,,143.83352573352568
+eduardo_1_02,Eduardo,107.0,71,69,True,True,True,True,,22,118.418678,128.02654497354496
+eduardo_1_03,Eduardo,127.0,5,67,True,False,True,True,,11,,124.70568903318897
+eduardo_1_04,Eduardo,112.0,7,9,True,True,True,True,,7,99.706949,105.19918253968248
+eduardo_1_05,Eduardo,103.0,67,67,True,True,True,True,,21,121.994255,106.61477777777776
+eduardo_1_06,Eduardo,96.0,12,47,True,True,True,True,,13,102.934061,105.87834920634914
+eduardo_1_07,Eduardo,112.0,79,68,True,False,True,True,,21,,121.0654338624338
+eduardo_1_08,Eduardo,12.0,40,42,True,True,True,True,,23,12.246376,18.93124531024531
+eduardo_1_09,Eduardo,123.0,79,79,True,True,True,True,,20,122.03034,123.02960702260697
+eduardo_1_10,Eduardo,105.0,64,67,True,True,True,True,,19,114.418215,119.24370899470891
+eduardo_1_11,Eduardo,71.0,12,6,True,True,True,True,,6,27.086133,81.21186507936507
+eduardo_1_12,Eduardo,92.0,5,67,True,False,True,True,,16,,116.00055122655115
+eduardo_1_13,Eduardo,79.0,4,6,True,False,True,True,,6,,69.42738888888888
+eduardo_1_14,Eduardo,99.0,58,57,True,True,True,True,,18,104.661609,106.96414814814807
+eduardo_1_15,Eduardo,103.0,5,64,True,False,True,True,,19,,114.65616233766227
+eduardo_1_16,Eduardo,80.0,7,61,True,True,True,True,,19,44.789399,99.43107936507936
+eduardo_1_17,Eduardo,86.0,6,19,True,True,True,True,,18,85.570604,80.06415079365078
+eduardo_1_18,Eduardo,43.0,14,18,True,True,True,True,,14,8.673868,21.176448773448776
+eduardo_1_19,Eduardo,83.0,7,71,True,True,True,True,,21,86.608919,104.39184920634915
+eduardo_1_20,Eduardo,6.0,12,18,True,True,True,True,,18,17.902884,18.98539321789322

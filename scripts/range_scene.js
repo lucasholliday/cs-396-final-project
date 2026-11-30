@@ -150,6 +150,10 @@ window.SwingRange = class SwingRange {
           this.zoomCamera(separation()/before,(a.x+b.x)/2,(a.y+b.y)/2);
         }
       }else if(pointers.size===1){
+        if(this.panDrag){
+          this.panDrag(event.clientX-previous.x,event.clientY-previous.y,event.shiftKey);
+          return;
+        }
         this.dragYaw+=(event.clientX-previous.x)*.008;
         const overview=this.cameraMode==='side_wide';
         this.dragPitch=THREE.MathUtils.clamp(this.dragPitch+(event.clientY-previous.y)*.004,
@@ -679,10 +683,9 @@ window.SwingRange = class SwingRange {
     let run=f.hopDistance*h+(f.roll-f.hopDistance)*g*g*(3-2*g)
       +startSpeed*f.groundTime*g*(1-g)*(1-g);
     if(elapsed+1e-9>=f.rollTime)run=f.roll;
-    const pos=land.clone().addScaledVector(f.rollVector,run);
     const progress=f.roll?run/f.roll:1;
-    // Ease from the incoming heading to the estimated two-dimensional endpoint.
-    pos.addScaledVector(f.endpoint.clone().addScaledVector(f.rollVector,-f.roll),progress*progress);
+    // Roll straight from the landing spot to the resting total endpoint with smooth deceleration.
+    const pos=land.clone().addScaledVector(f.endpoint,progress);
     pos.y=this.ballGroundY(pos.z)+4*f.hopHeight*h*(1-h);
     return {pos,run};
   }
@@ -839,9 +842,9 @@ window.SwingRange = class SwingRange {
       let position,aim;
       // Try the closest spectator position first. Look up to include high flights
       // before backing away for exceptionally wide misses or narrow screens.
-      for(let depth=5.4;depth<650;depth*=1.18){
+      for(let depth=this.teeSpectator?.depth??5.4;depth<650;depth*=1.18){
         position=tee.clone().addScaledVector(forward,-depth);
-        position.y=1.55+this.dragPitch*1.5;
+        position.y=(this.teeSpectator?.height??1.55)+this.dragPitch*1.5;
         let low=Infinity,high=-Infinity,left=Infinity,rightmost=-Infinity;
         const rays=this.overviewPoints.map(point=>point.clone().sub(position));
         for(const ray of rays){
@@ -1016,8 +1019,11 @@ window.SwingRange = class SwingRange {
       // Favor the planted toe when monocular depth makes the feet converge.
       ankle.x=T.MathUtils.lerp(ankle.x,anchor.x,pivot*.82);
       ankle.z=T.MathUtils.lerp(ankle.z,anchor.z,pivot*.82);
-      shoe.rotation.set(pitch,this.shoeYaw[k]+(k===1?.60:.08)*pivot,0,'YXZ');
-      const toe=new T.Vector3(0,-.044,.175);
+      // The lead heel stays down as its toe opens toward the target (negative Z).
+      const leadTurn=T.MathUtils.smoothstep(t,this.impact-.05,this.impact+.58);
+      const turn=k===1?.60*pivot:(2.48-this.shoeYaw[k])*leadTurn;
+      shoe.rotation.set(pitch,this.shoeYaw[k]+turn,0,'YXZ');
+      const toe=new T.Vector3(0,-.044,k===1?.175:-.055);
       const contact=toe.clone().applyAxisAngle(new T.Vector3(0,1,0),this.shoeYaw[k]);
       shoe.position.copy(ankle).add(contact).sub(toe.applyQuaternion(shoe.quaternion));
       shoe.position.y=Math.max(.09,shoe.position.y);
@@ -1026,7 +1032,8 @@ window.SwingRange = class SwingRange {
 
     }
     const club=row.club_display?.frames[Math.max(0,Math.min(row.world.length-1,Math.round(t*row.fps)))];
-    this.clubStatus=club?club.status:'model_synthesized';
+    const shaftFrame=T.MathUtils.clamp(Math.round(t*row.fps),0,row.world.length-1);
+    this.clubStatus=club?.status || row.poseformer_v2?.shaft_sources?.[shaftFrame] || 'model_synthesized';
     if(row.club_display){
       const marks=row.club_display.frames;
       const index=T.MathUtils.clamp(t*row.fps,0,marks.length-1);

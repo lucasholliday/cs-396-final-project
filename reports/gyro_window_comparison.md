@@ -1,0 +1,11 @@
+# Club gyro timing on the studio cohort
+
+54 complete shots, five held-out golfers, sessions grouped by golfer. Windows use the aligned club gyro peak as zero. The sensor sits below the grip. All features are post-shot estimates. Fixed ablations hold video features and the regressor constant within each target. The current65 control uses the original three delivery ratios. Alternative windows use mean unit-axis direction, 90th percentile angular speed and change in speed. Within-window controls permit comparisons of timing separately from changes in feature definition. Every window contained at least eight samples on every shot.
+
+Within each outer fold, a separate selector for each target minimizes mean inner golfer MAE, treating training golfers equally. All scalers and regressors fit training shots only. Reported aggregate errors weight shots equally. Endpoint comparisons keep both downrange estimates fixed to isolate lateral changes. The deployed reference was originally fitted on a broader cohort. Differences from that reference can reflect training composition, model family and feature changes.
+
+The same-regressor curve MAE was 21.57 ft for the original delivery ratios, 24.14 ft after appending the first 100 ms, and 22.15 ft after appending the first 400 ms. Using the five alternative descriptors alone, +100 to +400 ms gave 29.95 ft landing-side MAE compared with 36.04 ft at −80 to −15 ms. Inner selection gave 20.44 yd landing and 20.03 yd resting error versus deployed 17.91 and 17.18 yd. Every inner carry selection chose video only (11.13 yd). No evidence of a universal best window.
+
+After comparing fixed windows, an exploratory equal-weight blend preserved deployed distances, averaged deployed curvature with the original-ratios ridge estimate, and averaged deployed sides with late-follow estimates. Its landing and resting errors were 17.43 and 16.83 yd. Sid had the largest improvement. Andrew and Eduardo worsened on both endpoints. Choosing this combination after evaluation makes it a candidate for independent testing. The studio continues to serve its retained models.
+
+Reproduce with `OPENBLAS_NUM_THREADS=1 .venv/bin/python scripts/benchmark_gyro_windows.py`. Outputs under experiments/gyro_windows_v1 include per-shot estimates, coverage, per-golfer errors and inner selections.

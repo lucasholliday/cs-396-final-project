@@ -41,7 +41,7 @@ def clearance(frame, directions):
     return minimum
 
 
-def native_evidence(sid, record, desired):
+def native_evidence(sid, record, desired, use_contrast):
     """Use corroborated image directions while retaining the estimated depth."""
     times = np.arange(len(desired))/record['fps']+record['start']
     cues = []
@@ -69,6 +69,32 @@ def native_evidence(sid, record, desired):
                         l['motion_fraction']>.65 and v@unit(desired[i,:2])>.83):
                         cues.append((f['playback_s'],v,.45))
                         break
+    ray_path = DATA/f'shaft_contrast/{sid}.json'
+    ray_count = 0
+    ray_targets = np.zeros((len(times),2))
+    if use_contrast and ray_path.exists() and sid!='sid_1_01':
+        from shaft_contrast import timed_rays
+        angles = timed_rays(json.loads(ray_path.read_text()), times-record['start'])
+        valid = np.isfinite(angles)
+        radians = np.deg2rad(angles[valid])
+        desired[valid,:2] = np.column_stack([np.cos(radians),-np.sin(radians)]) * np.linalg.norm(desired[valid,:2],axis=1)[:,None]
+        ray_targets[valid]=np.column_stack([np.cos(radians),-np.sin(radians)])
+        ray_count = int(valid.sum())
+    # Reviewed shaft anchors or short seeded clubhead tracks take priority.
+    # Interpolate the grip at source PTS and retain the existing inferred depth.
+    if use_contrast and sid in {'lucas_1_02','sid_1_01'}:
+        from studio_shaft import assisted_heads
+        pose = json.loads((DATA/f'pose/{sid}.json').read_text())
+        hands = np.asarray(pose['landmarks'])[:,[15,16],:2].mean(axis=1)*[540,960]
+        local_times = times - record['start']
+        body_times = np.arange(len(hands))/pose['fps']
+        grips = np.column_stack([np.interp(local_times,body_times,col) for col in hands.T])
+        for i, observation in enumerate(assisted_heads(sid, local_times, grips)):
+            if observation:
+                vector = np.subtract(observation['head'],observation['grip'])*[1,-1]
+                if np.linalg.norm(vector) > 15:
+                    desired[i,:2] = unit(vector)*np.linalg.norm(desired[i,:2])
+                    ray_targets[i] = unit(vector)
     used=0
     for j,(t,v,w) in enumerate(cues):
         # Isolated shaft segments are commonly clothing or range features.
@@ -80,22 +106,27 @@ def native_evidence(sid, record, desired):
         target[:,:2]=v*np.linalg.norm(target[:,:2],axis=1)[:,None]
         desired[mask]=unit(desired[mask]*(1-w)+target*w)
         used+=1
-    return used
+    return used + ray_count, ray_targets
 
 
-def solve(record,sid):
+def solve(record,sid,use_contrast=True):
     frames=record['frames']
     desired=unit(np.array([f[1] for f in frames]))
-    used=native_evidence(sid,record,desired)
+    used,ray_targets=native_evidence(sid,record,desired,use_contrast)
+    projected=unit(sphere[:,:2])
     desired=unit(gaussian_filter1d(desired,1.6,axis=0,mode='nearest'))
     parents=np.zeros((len(frames),N),dtype=np.int16)
     cost=np.zeros(N)
+    clearance_weight, clearance_target = (800,1.20) if use_contrast and sid != 'sid_1_01' else (180,1.09)
     for i,frame in enumerate(frames):
         distance=clearance(frame,sphere)
         transition=cost[neighbors]+turn_cost
         best=transition.argmin(1)
         parents[i]=neighbors[np.arange(N),best]
-        cost=transition[np.arange(N),best]+(1-sphere@desired[i])+180*np.maximum(0,1.09-distance)**2
+        cost=transition[np.arange(N),best]+(1-sphere@desired[i])+clearance_weight*np.maximum(0,clearance_target-distance)**2
+        if ray_targets[i].any():
+            # Compare camera-plane headings independently of the unknown depth.
+            cost+=4*(1-projected@ray_targets[i])
         cost-=cost.min()
     path=np.empty(len(frames),dtype=int)
     path[-1]=np.argmin(cost)

@@ -234,3 +234,11 @@ The November 19 checkpoint compares two tracking crops and 35/70 ms gap recovery
 The [ball motion cutoff report](reports/ball_motion_gate_results.md) compares 60/80/150 ms launch windows and gives paired carry, landing and resting results. The wider review stays active, with a separate display check for sustained stationary detections.
 
 The [native-frame shaft review](reports/native_swing_shaft_review.md) includes commands for both all-shot searches, a higher-resolution comparison and a clubhead tracking pilot.
+
+The range uses MediaPipe Full with a temporal correction for reversed torso landmarks and a separate native-frame shaft tracker. [Pose and club tracking evaluation and reproduction](reports/pose_and_shaft_decision.md)
+
+## Five-tab presentation app
+
+Run `.venv/bin/python scripts/app_server.py` and open **http://localhost:8000** for the range, sky-view map, swing coach, net demo and model benchmarks. [Operation, reproduction and verification](reports/presentation_studio.md)
+
+To rebuild the local Coach notes and six-frame preview strips, run `.venv/bin/python scripts/cache_film_room.py` from the project root. Start the presentation app with `.venv/bin/python scripts/app_server.py` and open http://localhost:8000/#coach. Use a checkpoint to seek, **Guides** to compare the clean video, and **Practice plan** for linked demonstrations and rehearsals. Coaching reads reviewed club segments, the fixed address guides and an impact head reference. The source-bound archive annotations are in `annotations/coach_address_guides.json`. To regenerate optional moving shaft candidates from the original review clips, run `.venv/bin/python scripts/coach_club_frames.py` before building the film room. Recheck with `.venv/bin/python -m unittest discover -s tests` and `node scripts/verify_range_scene.js`.

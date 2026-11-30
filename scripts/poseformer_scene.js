@@ -345,21 +345,20 @@ class PoseFormerStudio {
 
     const jitterBadge = document.getElementById('pfJitterBadge');
     if (jitterBadge) {
-      const red = pf.jitter_reduction_pct || 62.5;
-      jitterBadge.textContent = `⚡ ${red}% Jitter Reduction vs MediaPipe`;
+      jitterBadge.textContent = '17 inferred joints · 27-frame window';
     }
 
     const peakWristBadge = document.getElementById('pfPeakWristBadge');
     if (peakWristBadge) {
       const p = pf.peak_wrist_speed_mps || 0;
-      peakWristBadge.textContent = `Peak: ${p.toFixed(2)} m/s`;
+      peakWristBadge.textContent = `Peak ${p.toFixed(2)} pose units/s`;
     }
 
     // Build 3D delivery arc trail from clubhead positions
     if (pf.clubhead_3d && pf.clubhead_3d.length > 0) {
       const pts = [];
       for (const h of pf.clubhead_3d) {
-        pts.push(new window.THREE.Vector3(h[0], -h[1], h[2]));
+        pts.push(new window.THREE.Vector3(h[0], -h[1], -h[2]));
       }
       this.arcLine.geometry.dispose();
       this.arcLine.geometry = new window.THREE.BufferGeometry().setFromPoints(pts);
@@ -466,34 +465,26 @@ class PoseFormerStudio {
 
     // Draw Golf Club on Video
     if (this.showClub) {
-      const grip = [
-        (j17_2d[13][0] + j17_2d[16][0]) / 2,
-        (j17_2d[13][1] + j17_2d[16][1]) / 2
-      ];
-
-      // Clubhead position: from club_display or forearm line
-      let head = null;
-      if (this.currentShot.club_display && this.currentShot.club_display.frames && this.currentShot.club_display.frames[frameIdx]) {
-        const cdf = this.currentShot.club_display.frames[frameIdx];
-        if (cdf.head) {
-          head = [ox + cdf.head[0] * (vw / 540) * scale, oy + cdf.head[1] * (vh / 960) * scale];
-        }
+      const sample = this.currentShot.poseformer_v2?.shaft_image?.[frameIdx];
+      if (!sample) {
+        const angle = this.currentShot.poseformer_v2?.shaft_ray_deg?.[frameIdx];
+        if (!Number.isFinite(angle)) return;
+        const start = mid(j17_2d[13], j17_2d[16]);
+        const rad = angle * Math.PI / 180;
+        const length = 100 * vw / 540 * scale;
+        ctx.save();
+        ctx.strokeStyle = '#f8fafc';
+        ctx.lineWidth = 2;
+        ctx.setLineDash([5, 3]);
+        ctx.beginPath();
+        ctx.moveTo(...start);
+        ctx.lineTo(start[0] + length * Math.cos(rad), start[1] + length * Math.sin(rad));
+        ctx.stroke();
+        ctx.restore();
+        return;
       }
-
-      if (!head) {
-        const midElbow = [
-          (j17_2d[12][0] + j17_2d[15][0]) / 2,
-          (j17_2d[12][1] + j17_2d[15][1]) / 2
-        ];
-        const dir = [grip[0] - midElbow[0], grip[1] - midElbow[1]];
-        const len = Math.hypot(dir[0], dir[1]);
-        const shaftLenPx = 180 * scale;
-        if (len > 1e-3) {
-          head = [grip[0] + (dir[0] / len) * shaftLenPx, grip[1] + (dir[1] / len) * shaftLenPx];
-        } else {
-          head = [grip[0] + 40 * scale, grip[1] + 160 * scale];
-        }
-      }
+      const project = ([x,y]) => [ox + x * vw / 540 * scale, oy + y * vh / 960 * scale];
+      const grip = project(sample.grip), head = project(sample.head);
 
       // Draw Chrome Steel Shaft
       ctx.beginPath();
@@ -569,7 +560,7 @@ class PoseFormerStudio {
     // 2. Update 3D Three.js skeleton
     const rawJoints = pf.skeleton_3d[this.frameIdx];
     const T = window.THREE;
-    const joints = rawJoints.map(j => new T.Vector3(j[0], -j[1], j[2]));
+    const joints = rawJoints.map(j => new T.Vector3(j[0], -j[1], -j[2]));
 
     for (let k = 0; k < 17; k++) {
       if (this.jointMeshes[k]) {
@@ -590,8 +581,8 @@ class PoseFormerStudio {
     if (pf.grip_3d && pf.clubhead_3d && this.showClub) {
       const rawGrip = pf.grip_3d[this.frameIdx];
       const rawHead = pf.clubhead_3d[this.frameIdx];
-      const grip = new T.Vector3(rawGrip[0], -rawGrip[1], rawGrip[2]);
-      const head = new T.Vector3(rawHead[0], -rawHead[1], rawHead[2]);
+      const grip = new T.Vector3(rawGrip[0], -rawGrip[1], -rawGrip[2]);
+      const head = new T.Vector3(rawHead[0], -rawHead[1], -rawHead[2]);
 
       const shaftVec = head.clone().sub(grip);
       const shaftLen = shaftVec.length();
@@ -652,11 +643,9 @@ class PoseFormerStudio {
       wristSpdEl.textContent = spd.toFixed(2);
     }
 
-    const clubSpdEl = document.getElementById('pfClubSpeed');
-    if (clubSpdEl && pf.wrist_speeds_mps) {
-      const wSpd = pf.wrist_speeds_mps[this.frameIdx] || 0;
-      const cMph = wSpd * 2.23694 * 3.4;
-      clubSpdEl.textContent = Math.round(cMph);
+    const shaftEvidence = document.getElementById('pfShaftEvidence');
+    if (shaftEvidence) {
+      shaftEvidence.textContent = (pf.shaft_sources?.[this.frameIdx] || 'estimated').replaceAll('_',' ');
     }
 
     const thoraxEl = document.getElementById('pfThoraxTilt');

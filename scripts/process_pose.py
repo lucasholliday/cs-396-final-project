@@ -94,7 +94,7 @@ def process(row, cfg):
     if len(contacts)==3:
         cv2.imwrite(str(out/f'{sid}_contact.jpg'),np.hstack(contacts))
     payload=dict(signature=signature,clip_start_playback_s=start,fps=fps,
-                 semantics=cfg['description'],landmarks=tracks,estimated_world_landmarks=world,features=features)
+                 image_width=width,image_height=height,semantics=cfg['description'],landmarks=tracks,estimated_world_landmarks=world,features=features)
     # JSON missing measurements are null, never nonstandard NaN.
     record.write_text(json.dumps(payload,default=float).replace('NaN','null'))
     return features

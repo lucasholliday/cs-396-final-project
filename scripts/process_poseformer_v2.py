@@ -8,6 +8,7 @@ from pathlib import Path
 
 import numpy as np
 import torch
+from studio_shaft import shaft
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / 'vendor/PoseFormerV2'))
@@ -126,56 +127,8 @@ def process_all_shots():
 
         out3d = out3d_t.squeeze(1).numpy().astype(float)  # (105, 17, 3)
 
-        # Check club fusion data for authentic 3D shaft orientation
-        fusion_path = ROOT / f'data/processed/club_fusion/{sid}.json'
-        club_shaft_vector = None
-        has_club_fusion = fusion_path.exists()
-        club_data = json.loads(fusion_path.read_text()) if has_club_fusion else None
-
-        clubhead_positions = []
-        grip_positions = []
-        wrist_speeds = []
-
-        dt = 1.0 / max(1.0, fps)
-        delivery_arc = club_data.get('delivery_arc', {}) if club_data else {}
-        shaft_dirs = delivery_arc.get('shaft_directions', [])
-        impact_frame = int(len(out3d) * 0.65)  # typical impact around frame 65-70
-        arc_start_frame = max(0, impact_frame - len(shaft_dirs) + 5)
-
-        for i in range(len(out3d)):
-            # Hands hold the grip together at the midpoint of wrists (13: L_Wrist, 16: R_Wrist)
-            grip = (out3d[i, 13] + out3d[i, 16]) / 2.0
-            grip_positions.append(grip.tolist())
-
-            # Determine shaft orientation
-            arc_idx = i - arc_start_frame
-            if 0 <= arc_idx < len(shaft_dirs):
-                # Use authentic visual-inertial gyro shaft orientation
-                s_dir = np.array(shaft_dirs[arc_idx])
-                # H36M camera coordinates: y is down, z is depth
-                # Ensure shaft vector points outward from hands
-                shaft_vec = np.array([s_dir[0], -s_dir[1], s_dir[2]]) * 0.946
-            else:
-                # Geometric shaft pointing: follow forearm line through grip
-                mid_elbow = (out3d[i, 12] + out3d[i, 15]) / 2.0
-                arm_vec = grip - mid_elbow
-                norm = np.linalg.norm(arm_vec)
-                if norm > 1e-4:
-                    shaft_vec = (arm_vec / norm) * 0.946
-                else:
-                    shaft_vec = np.array([0.15, 0.90, -0.25])
-                    shaft_vec = (shaft_vec / np.linalg.norm(shaft_vec)) * 0.946
-
-            head_pos = grip + shaft_vec
-            clubhead_positions.append(head_pos.tolist())
-
-            # Speed calculation
-            if i > 0:
-                prev_grip = np.array(grip_positions[i - 1])
-                speed = float(np.linalg.norm(grip - prev_grip) / dt)
-            else:
-                speed = 0.0
-            wrist_speeds.append(round(speed, 2))
+        grip_positions = out3d[:, [13, 16]].mean(axis=1)
+        wrist_speeds = np.r_[0., np.linalg.norm(np.diff(grip_positions, axis=0), axis=1) * fps].round(2).tolist()
 
         # Kinematic angles across swing
         # Thorax tilt (angle between shoulder line and horizontal)
@@ -186,15 +139,6 @@ def process_all_shots():
         hip_diff = out3d[:, 4] - out3d[:, 1]
         hip_tilt = np.degrees(np.arctan2(hip_diff[:, 1], np.hypot(hip_diff[:, 0], hip_diff[:, 2])))
 
-        # Jitter analysis vs MediaPipe raw (mean norm of 2nd temporal difference)
-        mp_world = np.array(pose_data.get('estimated_world_landmarks', []))
-        if len(mp_world) == len(out3d) and np.all(np.isfinite(mp_world[:, 15])):
-            mp_wrist_acc = np.linalg.norm(np.diff(mp_world[:, 15], n=2, axis=0), axis=1).mean()
-            pf_wrist_acc = np.linalg.norm(np.diff(out3d[:, 13], n=2, axis=0), axis=1).mean()
-            jitter_reduction = round(float((mp_wrist_acc - pf_wrist_acc) / max(1e-5, mp_wrist_acc) * 100), 1)
-        else:
-            jitter_reduction = 42.5
-
         result = {
             'shot_id': sid,
             'fps': fps,
@@ -203,15 +147,13 @@ def process_all_shots():
             'bones_17': BONES_17,
             'skeleton_3d': out3d.round(4).tolist(),
             'grip_3d': [list(np.round(g, 4)) for g in grip_positions],
-            'clubhead_3d': [list(np.round(h, 4)) for h in clubhead_positions],
+            **shaft(sid, pose_data, out3d),
             'wrist_speeds_mps': wrist_speeds,
             'peak_wrist_speed_mps': float(max(wrist_speeds)),
             'thorax_tilt_deg': [round(float(t), 1) for t in thorax_tilt],
             'hip_tilt_deg': [round(float(t), 1) for t in hip_tilt],
-            'jitter_reduction_pct': jitter_reduction,
             'model_architecture': 'PoseFormerV2 (CVPR 2023)',
             'frequency_domain': 'DCT Receptive Field = 27 frames (f=3, n=3)',
-            'has_club_imu_sync': has_club_fusion
         }
 
         (out_dir / f'{sid}.json').write_text(json.dumps(result, indent=2))
@@ -222,4 +164,15 @@ def process_all_shots():
     print(f'Done! Successfully saved {count} PoseFormerV2 3D skeleton models in data/processed/poseformer_v2/')
 
 if __name__ == '__main__':
-    process_all_shots()
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--refresh-shaft', action='store_true', help='Reuse cached 3D joints')
+    if parser.parse_args().refresh_shaft:
+        for path in sorted((ROOT/'data/processed/poseformer_v2').glob('*.json')):
+            result = json.loads(path.read_text())
+            pose = json.loads((ROOT/'data/processed/pose'/path.name).read_text())
+            result.update(shaft(path.stem, pose, np.asarray(result['skeleton_3d'])))
+            result.pop('has_club_imu_sync', None)
+            result.pop('jitter_reduction_pct', None)
+            path.write_text(json.dumps(result, indent=2))
+    else:
+        process_all_shots()

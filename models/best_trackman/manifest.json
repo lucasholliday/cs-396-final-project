@@ -1,0 +1,169 @@
+[
+  {
+    "target": "Carry flat (yd)",
+    "label": "Flat carry",
+    "unit": "yd",
+    "sensors": "Camera (240 fps)",
+    "model_name": "Random Forest (150 trees, min_leaf=3)",
+    "features": [
+      "proj_vy (vertical launch rate)",
+      "proj_depth_rate (1/z perspective shrink)"
+    ],
+    "n": 65,
+    "logo_mae": 9.233,
+    "cv_5fold_mae": 7.783
+  },
+  {
+    "target": "Total (yd)",
+    "label": "Total distance",
+    "unit": "yd",
+    "sensors": "Camera (Coupled)",
+    "model_name": "Random Forest Carry + Ridge(20) Rollout",
+    "features": [
+      "Predicted carry",
+      "Ball speed",
+      "Launch angle",
+      "Apex height",
+      "Landing angle",
+      "Hang time"
+    ],
+    "n": 65,
+    "logo_mae": 10.342,
+    "cv_5fold_mae": 8.391
+  },
+  {
+    "target": "Ball speed (mph)",
+    "label": "Ball speed",
+    "unit": "mph",
+    "sensors": "Camera (240 fps)",
+    "model_name": "Ridge Regression (\u03b1=10)",
+    "features": [
+      "proj_vy (vertical launch rate)",
+      "proj_depth_rate (1/z perspective shrink)"
+    ],
+    "n": 65,
+    "logo_mae": 6.765,
+    "cv_5fold_mae": 6.388
+  },
+  {
+    "target": "Launch angle (deg)",
+    "label": "Launch angle",
+    "unit": "\u00b0",
+    "sensors": "Camera (240 fps)",
+    "model_name": "SVR (RBF kernel, C=1)",
+    "features": [
+      "proj_vy (vertical launch rate)",
+      "proj_depth_rate (1/z perspective shrink)"
+    ],
+    "n": 65,
+    "logo_mae": 2.113,
+    "cv_5fold_mae": 1.562
+  },
+  {
+    "target": "Launch direction (deg; R+)",
+    "label": "Launch direction",
+    "unit": "\u00b0",
+    "sensors": "Camera (240 fps)",
+    "model_name": "Ridge Regression (\u03b1=10)",
+    "features": [
+      "proj_vx",
+      "proj_vy",
+      "proj_depth_rate",
+      "proj_angle (atan2)",
+      "proj_shift",
+      "fit_dx_030 / 100",
+      "fit_rise_030 / 100"
+    ],
+    "n": 65,
+    "logo_mae": 1.185,
+    "cv_5fold_mae": 1.166
+  },
+  {
+    "target": "Curve signed (ft; R+)",
+    "label": "Curve",
+    "unit": "ft",
+    "sensors": "Camera + Club IMU",
+    "model_name": "Ridge Regression (\u03b1=10)",
+    "features": [
+      "Camera trajectory (9 features)",
+      "roll_ratio_mean (\u221280..\u221215 ms)",
+      "roll_closure_ratio",
+      "path_tilt_ratio",
+      "dynamic_face_angle_deg"
+    ],
+    "n": 65,
+    "logo_mae": 19.85,
+    "cv_5fold_mae": 16.969
+  },
+  {
+    "target": "Carry side (ft; R+)",
+    "label": "Carry side",
+    "unit": "ft",
+    "sensors": "Camera + Club IMU (Coupled)",
+    "model_name": "Ridge Regression (\u03b1=50)",
+    "features": [
+      "3 \u00b7 Carry \u00b7 tan(LaunchDir) (start-line aim)",
+      "Predicted Curve (ft, from Camera + Club IMU)"
+    ],
+    "n": 65,
+    "logo_mae": 25.097,
+    "cv_5fold_mae": 18.051
+  },
+  {
+    "target": "Height (ft)",
+    "label": "Apex height",
+    "unit": "ft",
+    "sensors": "Camera (240 fps)",
+    "model_name": "Random Forest (150 trees, min_leaf=3)",
+    "features": [
+      "proj_vy (vertical launch rate)",
+      "proj_depth_rate (1/z perspective shrink)"
+    ],
+    "n": 65,
+    "logo_mae": 6.247,
+    "cv_5fold_mae": 5.017
+  },
+  {
+    "target": "Landing angle (deg)",
+    "label": "Landing angle",
+    "unit": "\u00b0",
+    "sensors": "Camera (240 fps)",
+    "model_name": "Gradient Boosting (depth=2, 80 trees)",
+    "features": [
+      "proj_vy (vertical launch rate)",
+      "proj_depth_rate (1/z perspective shrink)"
+    ],
+    "n": 65,
+    "logo_mae": 2.745,
+    "cv_5fold_mae": 2.232
+  },
+  {
+    "target": "Hang time (s)",
+    "label": "Hang time",
+    "unit": "s",
+    "sensors": "Camera (240 fps)",
+    "model_name": "Random Forest (150 trees, min_leaf=3)",
+    "features": [
+      "proj_vy (vertical launch rate)",
+      "proj_depth_rate (1/z perspective shrink)"
+    ],
+    "n": 65,
+    "logo_mae": 0.272,
+    "cv_5fold_mae": 0.241
+  },
+  {
+    "target": "Total side (ft; R+)",
+    "label": "Total side",
+    "unit": "ft",
+    "sensors": "Camera + Club IMU (Coupled)",
+    "model_name": "Carry Side + Ridge(50) Lateral Rollout",
+    "features": [
+      "Predicted Carry Side",
+      "3 \u00b7 Rollout \u00b7 tan(LaunchDir)",
+      "Predicted Curve (ft)"
+    ],
+    "n": 65,
+    "logo_mae": 30.495,
+    "cv_5fold_mae": 21.527
+  }
+]
